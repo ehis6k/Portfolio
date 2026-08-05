@@ -2,6 +2,19 @@ import { ExperienceItem } from "./types";
 
 export const experience: ExperienceItem[] = [
   {
+    id: "fujifilm-intern-2026",
+    type: "work",
+    role: "Software Engineer Intern",
+    company: "Fujifilm Electronic Materials",
+    location: "Zwijndrecht, Belgium",
+    start: "Jul 2026",
+    end: "Present",
+    highlights: [
+      "Building a local, on-premises AI assistant (no cloud, nothing leaves the building) that answers questions from internal docs.",
+      "Stack: Ollama, Qwen3, and a vector database for retrieval. Currently a POC.",
+    ],
+  },
+  {
     id: "utonomy-intern",
     type: "work",
     role: "Software Engineer Intern",
