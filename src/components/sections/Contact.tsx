@@ -11,9 +11,9 @@ export function ContactSection() {
     <section id="contact" aria-labelledby="contact-heading" className="section bg-white">
       <div className="container">
         <div className="max-w-prose mx-auto text-center">
-          <H2 id="contact-heading" className="mb-4">Get In Touch</H2>
+          <H2 id="contact-heading" className="mb-4">Get in touch</H2>
           <Lead className="mb-8">
-            Interested in collaborating or learning more about my work? I'm always open to discussing new opportunities and interesting projects.
+            Want to collaborate or ask about a project? Reach out.
           </Lead>
 
           <div className="flex flex-wrap justify-center gap-4">

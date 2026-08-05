@@ -226,13 +226,13 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             className="text-2xl md:text-3xl font-bold mb-2"
             style={{ color: '#F8F9FA' }}
           >
-            Let's get in touch
+            Send a message
           </h3>
           <p 
             className="text-base leading-relaxed"
             style={{ color: '#CBD5E1' }}
           >
-            Fill out the form below and I'll get back to you with a personalized quote and project details.
+            Fill out the form and I'll reply with a quote and next steps.
           </p>
         </div>
       )}
@@ -394,7 +394,7 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
               className="flex items-center space-x-2 text-green-400 bg-green-400/10 border border-green-400/20 rounded-lg p-3"
             >
               <CheckCircle className="w-5 h-5" />
-              <span>Message sent successfully! I'll get back to you soon.</span>
+              <span>Message sent. I'll get back to you soon.</span>
             </motion.div>
           )}
 

@@ -73,13 +73,13 @@ const Services = () => {
           <div className="text-center mb-16">
             <SlideUp>
               <h1 className="text-4xl md:text-5xl font-bold text-charcoal mb-6">
-                Professional <span className="text-teal">Services</span>
+                <span className="text-teal">Services</span>
               </h1>
             </SlideUp>
             <SlideUp delay={0.2}>
               <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-                I provide comprehensive software development solutions 
-                tailored to your needs. Contact me for personalized pricing and project details.
+                Software development for websites, apps, APIs, and fixes.
+                Ask for pricing based on your project.
               </p>
             </SlideUp>
           </div>
@@ -128,11 +128,11 @@ const Services = () => {
           <Card className="border-l-4 border-l-teal p-8 text-center bg-slate-50/50">
             <SlideUp delay={0.7}>
               <h3 className="text-2xl font-bold text-charcoal mb-4">
-                Student-Friendly Pricing Available
+                Student pricing available
               </h3>
               <p className="text-slate-600 mb-8 max-w-2xl mx-auto">
-                I offer competitive rates with special pricing for students and educational projects. 
-                Contact me to discuss your specific needs and receive a personalized quote.
+                I offer lower rates for students and educational projects.
+                Email me with what you need and I'll send a quote.
               </p>
               <motion.div
                 whileHover={{ scale: 1.05 }}

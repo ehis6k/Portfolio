@@ -5,7 +5,7 @@ export const skills: SkillGroup[] = [
     id: "backend",
     category: "Backend",
     description:
-      "Building RESTful and event-driven APIs with Java, Spring Boot, and .NET to power enterprise workflows and microservices.",
+      "REST and event-driven APIs with Java, Spring Boot, and .NET for enterprise workflows and microservices.",
     tools: [
       "Java",
       "Spring Boot",
@@ -34,7 +34,7 @@ export const skills: SkillGroup[] = [
     id: "frontend",
     category: "Frontend",
     description:
-      "Creating responsive, accessible user interfaces with React, TypeScript, and modern CSS frameworks for optimal user experiences.",
+      "Responsive, accessible interfaces with React, TypeScript, and modern CSS frameworks.",
     tools: [
       "React",
       "TypeScript",
@@ -53,7 +53,7 @@ export const skills: SkillGroup[] = [
     id: "devops",
     category: "DevOps",
     description:
-      "Orchestrating cloud infrastructure, CI/CD pipelines, and containerized deployments on Scaleway, Azure, and Vercel for scalable, reliable systems.",
+      "Cloud infrastructure, CI/CD, and containerized deployments on Scaleway, Azure, and Vercel.",
     tools: [
       "Docker",
       "Kubernetes",
@@ -74,7 +74,7 @@ export const skills: SkillGroup[] = [
     id: "data-ml",
     category: "Data & Machine Learning",
     description:
-      "Processing datasets, training models, and building ML pipelines with Python, scikit-learn, and transformers for data-driven insights.",
+      "Datasets, model training, and ML pipelines with Python, scikit-learn, and transformers.",
     tools: [
       "Python",
       "Pandas",
@@ -91,7 +91,7 @@ export const skills: SkillGroup[] = [
     id: "ai-llm",
     category: "AI & LLM",
     description:
-      "Building production MCP servers, multi-agent systems, and LLM-powered tools with real-time context pipelines and privacy-first data access.",
+      "Production MCP servers, multi-agent systems, and LLM tools with real-time context pipelines and privacy-first data access.",
     tools: [
       "MCP SDK (Streamable HTTP)",
       "LangChain",

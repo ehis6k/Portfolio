@@ -16,7 +16,7 @@ export const projects: Project[] = [
     name: "Asset Management System (AMS)",
     slug: "asset-management-system",
     summary:
-      "Enterprise asset lifecycle platform powering Fujifilm Europe's IT infrastructure visibility.",
+      "Asset lifecycle platform for Fujifilm Europe's IT inventory and infrastructure visibility.",
     role: "Full-stack Developer",
     status: "in-progress",
     tags: ["Featured", "Enterprise", "Internal"],
@@ -31,7 +31,7 @@ export const projects: Project[] = [
     },
     caseStudy: {
       problem:
-        "Fujifilm Europe needed a centralized system to catalog and manage IT hardware assets across multiple locations, with unique serial tracking, automated discovery, and comprehensive transaction history.",
+        "Fujifilm Europe needed a centralized system to catalog and manage IT hardware assets across multiple locations, with unique serial tracking, automated discovery, and full transaction history.",
       constraints: [
         "Must integrate with existing Active Directory infrastructure",
         "Deploy within secure Fujifilm internal network",
@@ -55,7 +55,7 @@ export const projects: Project[] = [
     name: "Utonomy MCP Servers",
     slug: "utonomy-mcp-servers",
     summary:
-      "Two production-deployed MCP servers built for Utonomy's Solid-based data platform — giving AI agents shared architectural context and privacy-first access to personal pod data.",
+      "Two production MCP servers for Utonomy's Solid-based data platform: shared architectural context for AI agents, and privacy-first access to personal pod data.",
     role: "Software Engineer Intern",
     status: "completed",
     tags: ["MCP", "AI Tooling", "Solid/RDF", "Production"],
@@ -71,7 +71,7 @@ export const projects: Project[] = [
       "GitHub Actions",
     ],
     image: "/assets/img/utonomy/utonomy_logo.jpeg",
-    imageAlt: "Utonomy logo — Solid-based personal data platform",
+    imageAlt: "Utonomy logo, Solid-based personal data platform",
     gallery: [
       "/assets/img/utonomy/utonomy_logo.jpeg",
       "/assets/img/utonomy/office_PC_coding.jpeg",
@@ -104,7 +104,7 @@ export const projects: Project[] = [
     name: "BanditGames",
     slug: "bandit-games",
     summary:
-      "Microservices gaming platform — enterprise-level full-stack architecture with containerized services for gaming and AI.",
+      "Microservices gaming platform with containerized services for gaming and AI.",
     role: "Full-stack Developer",
     status: "completed",
     tags: ["Microservices", "AI/ML", "Full-stack"],
@@ -129,7 +129,7 @@ export const projects: Project[] = [
     name: "Adullam - Bible Journal App",
     slug: "adullam-bible-app",
     summary:
-      "Beautiful React Native app for Bible journaling with AI-powered insights and multi-language support.",
+      "React Native app for Bible journaling with AI insights and multi-language support.",
     role: "Mobile Developer",
     status: "in-progress",
     tags: ["Mobile", "React Native", "AI"],
@@ -154,7 +154,7 @@ export const projects: Project[] = [
     name: "Multi-Agent AI Systems",
     slug: "multi-agent-dai6",
     summary:
-      "Advanced AI project showcasing multi-agent systems and reinforcement learning with a dedicated frontend.",
+      "Multi-agent systems and reinforcement learning project with a dedicated frontend.",
     role: "AI Engineer",
     status: "completed",
     tags: ["AI/ML", "Reinforcement Learning", "Research"],
@@ -172,7 +172,7 @@ export const projects: Project[] = [
     name: "Enterprise Full-stack System",
     slug: "programming-6-fullstack",
     summary:
-      "Production-ready Spring Boot backend and React frontend with automated CI/CD pipelines.",
+      "Spring Boot backend and React frontend with automated CI/CD pipelines.",
     role: "Full-stack Developer",
     status: "completed",
     tags: ["Full-stack", "CI/CD", "Enterprise"],
@@ -214,7 +214,7 @@ export const projects: Project[] = [
     name: "Deep Learning & RL Research",
     slug: "deep-learning-rl",
     summary:
-      "Deep learning and reinforcement learning implementations demonstrating ML depth.",
+      "Deep learning and reinforcement learning implementations.",
     role: "ML Engineer",
     status: "completed",
     tags: ["AI/ML", "Deep Learning", "Research"],

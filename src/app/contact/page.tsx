@@ -15,13 +15,13 @@ export default function ContactPage() {
               className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4"
               style={{ color: '#F8F9FA' }}
             >
-              Get Your <span style={{ color: '#00D4AA' }}>Quote</span>
+              Get a <span style={{ color: '#00D4AA' }}>quote</span>
             </h1>
             <p 
               className="text-base md:text-lg leading-relaxed max-w-xl mx-auto"
               style={{ color: '#CBD5E1' }}
             >
-              Fill out the form below and I'll get back to you with a personalized quote and project details.
+              Fill out the form and I'll reply with a quote and next steps.
             </p>
           </div>
 
