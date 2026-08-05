@@ -21,7 +21,7 @@ export function ProjectArchiveSection() {
         <div className="mb-8">
           <H2 id="more-projects-heading" className="mb-4">More Projects</H2>
           <Lead className="max-w-prose">
-            Additional work spanning backend APIs, frontend applications, machine learning, and cloud infrastructure.
+            Backend APIs, frontends, ML, and cloud work beyond the featured case study.
           </Lead>
         </div>
 

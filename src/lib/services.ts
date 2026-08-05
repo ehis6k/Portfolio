@@ -12,7 +12,7 @@ export const services: Service[] = [
   {
     id: 'static-website',
     title: 'Static Website Development',
-    description: 'Professional informational websites built with modern technologies for optimal performance and user experience.',
+    description: 'Informational websites built for performance, with responsive layout and clear UX.',
     category: 'software',
     features: ['HTML/CSS/JavaScript', 'Responsive Design', 'SEO Optimization', 'Fast Loading'],
     cta: 'Get Quote'
@@ -21,7 +21,7 @@ export const services: Service[] = [
     id: 'web-application',
     title: 'Web Application Development',
     category: 'software',
-    description: 'Full-stack web applications with user accounts, databases, and advanced functionality using Spring Boot or ASP.NET.',
+    description: 'Full-stack web applications with user accounts and databases, using Spring Boot or ASP.NET.',
     features: ['User Authentication', 'Database Integration', 'API Development', 'Admin Dashboard'],
     cta: 'Get Quote'
   },
@@ -29,7 +29,7 @@ export const services: Service[] = [
     id: 'mobile-app',
     title: 'Mobile App Development',
     category: 'software',
-    description: 'Native iOS/Android apps or cross-platform solutions for seamless mobile experiences.',
+    description: 'Native iOS/Android apps or cross-platform builds.',
     features: ['iOS & Android', 'Cross-Platform', 'App Store Deployment', 'Push Notifications'],
     cta: 'Get Quote'
   },
@@ -37,7 +37,7 @@ export const services: Service[] = [
     id: 'api-integration',
     title: 'API Integration & Development',
     category: 'software',
-    description: 'REST APIs, internal tools, and local AI setup for seamless system integration.',
+    description: 'REST APIs, internal tools, and local AI setup for system integration.',
     features: ['REST API Design', 'Third-party Integration', 'Local AI Setup', 'Documentation'],
     cta: 'Get Quote'
   },
@@ -45,7 +45,7 @@ export const services: Service[] = [
     id: 'debugging-fixes',
     title: 'Debugging & Code Fixes',
     category: 'software',
-    description: 'Expert debugging services for existing codebases and hosting issues.',
+    description: 'Debugging for existing codebases and hosting issues.',
     features: ['Code Review', 'Bug Fixing', 'Performance Optimization', 'Hosting Issues'],
     cta: 'Get Quote'
   }

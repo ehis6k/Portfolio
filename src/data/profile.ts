@@ -2,10 +2,10 @@ import { Profile } from "./types";
 
 export const profile: Profile = {
   name: "Gabriel Uwaila",
-  role: "Full‑stack / Backend Engineer",
+  role: "Full-stack / Backend Engineer",
   location: "Belgium",
   summary:
-    "CS graduate and Software Engineer Intern at Utonomy, passionate about building production-grade backend systems, MCP tooling, and full-stack applications.",
+    "CS graduate and Software Engineer Intern at Utonomy. I build production backend systems, MCP tooling, and full-stack apps.",
   profileImage: "/assets/img/profile/new_profile_pic.jpeg",
   now: "Building an asset management platform at Fujifilm with .NET 9.",
   next: "Exploring distributed systems and cloud-native architectures.",

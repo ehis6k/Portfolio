@@ -25,7 +25,7 @@ export const experience: ExperienceItem[] = [
     start: "Feb 2025",
     end: "March 2026",
     highlights: [
-      "Built AI Shark for the Fujifilm Global AI Challenge — internal phishing simulation platform targeting 10 departments; used Fujifilm's internal LLM to generate personalised phishing emails with configurable difficulty, open/click tracking, and admin analytics dashboard. Stack: React, TypeScript, ASP.NET Core 10, Entity Framework Core, SQL Server.",
+      "Built AI Shark for the Fujifilm Global AI Challenge: internal phishing simulation platform targeting 10 departments; used Fujifilm's internal LLM to generate personalised phishing emails with configurable difficulty, open/click tracking, and admin analytics dashboard. Stack: React, TypeScript, ASP.NET Core 10, Entity Framework Core, SQL Server.",
       "Developed Asset Management System (AMS) tracking 500+ IT assets with serial numbers, borrowing/returning workflows, and AD-backed role-based access control. Stack: .NET 9, Blazor Server, SQL Server, Dapper.",
       "Maintained a mission-critical C# Blazor app for the Infrastructure Team, resolving 15 bugs and shipping new features; created PowerShell automation scripts for Cisco switch upgrades across 30 devices.",
     ],
@@ -39,9 +39,8 @@ export const experience: ExperienceItem[] = [
     start: "2021",
     end: "2026",
     highlights: [
-      "Final year student specializing in full-stack development and software engineering",
-      "Strong foundation in software development principles and methodologies",
-      "Focus on modern web technologies, backend systems, and cloud computing",
+      "Applied Computer Science with a focus on full-stack development and software engineering",
+      "Coursework in modern web technologies, backend systems, and cloud computing",
     ],
   },
 ];
