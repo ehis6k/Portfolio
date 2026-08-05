@@ -22,7 +22,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gabriel Uwaila – Full‑stack / Backend Engineer",
+  title: "Gabriel Uwaila - Full-stack / Backend Engineer",
   description:
     "Backend-focused portfolio and engineering journal. Full-stack developer specializing in Spring Boot, .NET 9, and React. Featured case study: Asset Management System built with .NET 9 and Blazor Server.",
   keywords: [
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://gabrieluwaila.com",
-    title: "Gabriel Uwaila – Full‑stack / Backend Engineer",
+    title: "Gabriel Uwaila - Full-stack / Backend Engineer",
     description:
       "Backend-focused portfolio and engineering journal. Full-stack developer specializing in Spring Boot, .NET 9, and React.",
     siteName: "Gabriel Uwaila Portfolio",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gabriel Uwaila – Full‑stack / Backend Engineer",
+    title: "Gabriel Uwaila - Full-stack / Backend Engineer",
     description:
       "Backend-focused portfolio and engineering journal. Full-stack developer specializing in Spring Boot, .NET 9, and React.",
     images: ["/assets/img/profile/profile_pic.jpeg"],

@@ -24,9 +24,9 @@ export interface HeroContent {
 
 // Hero content data from PRD - Dark IDE Precision Theme
 export const heroContent: HeroContent = {
-  headline: "Engineering Scalable Backends & Interactive Systems.",
+  headline: "Scalable backends and interactive systems.",
   subheadline:
-    "CS graduate and Software Engineer Intern at **Utonomy**. I bridge the gap between complex system architecture and responsive frontend experiences.",
+    "CS graduate and Software Engineer Intern at **Utonomy**. I work across backend architecture and responsive frontends.",
   status: "Currently: CS New Grad · Software Engineer Intern @ Utonomy",
   ctas: [
     {
