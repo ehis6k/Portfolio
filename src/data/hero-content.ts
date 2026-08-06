@@ -27,7 +27,7 @@ export const heroContent: HeroContent = {
   headline: "Scalable backends and interactive systems.",
   subheadline:
     "CS graduate and Software Engineer Intern at **Utonomy**. I work across backend architecture and responsive frontends.",
-  status: "Currently: CS New Grad · Software Engineer Intern @ Utonomy",
+  status: "Currently: BASc Cum Laude · Software Engineer Intern @ Fujifilm & Utonomy",
   ctas: [
     {
       label: "View Projects",
@@ -42,7 +42,7 @@ export const heroContent: HeroContent = {
   ],
   profileImage: {
     src: "/assets/img/profile/new_profile_pic.jpeg",
-    alt: "Portrait of Gabriel Uwaila, Final-year CS student and IT Staff at Fujifilm",
+    alt: "Portrait of Gabriel Uwaila, Backend Engineer and Applied Computer Science graduate",
   },
 };
 
