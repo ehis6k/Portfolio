@@ -46,14 +46,16 @@ export const experience: ExperienceItem[] = [
   {
     id: "kdg-bachelors",
     type: "education",
-    role: "Applied Computer Science",
+    role: "Bachelor of Applied Science, Applied Computer Science",
     company: "Karel de Grote University College",
     location: "Belgium",
     start: "2021",
     end: "2026",
     highlights: [
-      "Applied Computer Science with a focus on full-stack development and software engineering",
-      "Coursework in modern web technologies, backend systems, and cloud computing",
+      "Graduated Cum Laude, 2026.",
+      "Coursework in software development, databases, IT infrastructure, data science, machine learning, and cloud technologies.",
+      "Practical experience across full-stack engineering, business collaboration, and problem-solving through project-based modules and international study.",
+      "Activities: Tutoring — Programming Fundamentals.",
     ],
   },
 ];
