@@ -2,16 +2,30 @@ import { ExperienceItem } from "./types";
 
 export const experience: ExperienceItem[] = [
   {
+    id: "carecogni",
+    type: "work",
+    role: "Software Engineer",
+    company: "Carecogni",
+    location: "Utrecht, Netherlands",
+    start: "Aug 2026",
+    end: "Present",
+    highlights: [
+      "Full-time software engineer on Carecogni's healthcare data platform (hybrid, Utrecht).",
+      "Backend: Python, Dagster ETL pipelines, SQLAlchemy and Alembic on PostgreSQL, Pydantic, Poetry.",
+      "Frontend: React.",
+    ],
+  },
+  {
     id: "fujifilm-intern-2026",
     type: "work",
     role: "Software Engineer Intern",
     company: "Fujifilm Electronic Materials",
-    location: "Zwijndrecht, Belgium",
+    location: "Zwijndrecht, Flemish Region, Belgium",
     start: "Jul 2026",
-    end: "Present",
+    end: "Aug 2026",
     highlights: [
-      "Building a local, on-premises AI assistant (no cloud, nothing leaves the building) that answers questions from internal docs.",
-      "Stack: Ollama, Qwen3, and a vector database for retrieval. Currently a POC.",
+      "Built a local, on-premises RAG assistant for internal documentation, fully offline with no data leaving the building. Used Ollama and Qwen3 for inference and Qdrant as the vector store for retrieval.",
+      "Designed and automated a CI/CD pipeline from git to IIS, replacing manual deployments.",
     ],
   },
   {
@@ -20,13 +34,13 @@ export const experience: ExperienceItem[] = [
     role: "Software Engineer Intern",
     company: "Utonomy",
     location: "Utrecht, Netherlands",
-    start: "March 2026",
-    end: "Present",
+    start: "Apr 2026",
+    end: "Jun 2026",
     highlights: [
-      "Designed and built two production-deployed MCP (Model Context Protocol) servers for Utonomy's Solid-based data platform.",
-      "hive-mind: remote MCP server giving AI coding agents (Cursor, Claude Code) shared architectural context of the Utonomy monorepo; built service documentation tooling, lookup/search tools, GitHub webhook-based context refresh pipeline, and bearer auth middleware; deployed on Scaleway serverless containers.",
-      "u-mind: privacy-first personal context MCP server exposing user pod data (Solid/RDF) to AI clients via OAuth2 + PKCE; enables consent-aware read/write of personal data models with automatic audit logging.",
-      "Tech stack: TypeScript, Node.js, Fastify, MCP SDK (Streamable HTTP), Solid/RDF, Zod, pnpm/Turborepo, Docker, Scaleway, GitHub Actions CI/CD.",
+      "Designed and built two production-deployed MCP servers for Utonomy's Solid-based data platform.",
+      "hive-mind: remote MCP server giving AI coding agents (Cursor, Claude Code) shared architectural context of the Utonomy monorepo; service documentation tooling, lookup and search tools, bearer auth middleware; deployed on Scaleway serverless containers.",
+      "u-mind: privacy-first personal context MCP server exposing user pod data (Solid/RDF) to AI clients via OAuth2 + PKCE; consent-aware read/write of personal data models (profile, shopping preferences) with automatic audit logging through idp-server's existing ACL and DataAccessLog infrastructure.",
+      "Tech stack: TypeScript, Node.js, Fastify, MCP SDK (Streamable HTTP), Solid/RDF, Zod, pnpm/Turborepo, Docker, Scaleway, GitHub Actions CI/CD, Linear.",
     ],
   },
   {
@@ -52,11 +66,10 @@ export const experience: ExperienceItem[] = [
     start: "2021",
     end: "2026",
     highlights: [
-      "Graduated Cum Laude, 2026.",
+      "Graduated Cum Laude, June 2026.",
       "Coursework in software development, databases, IT infrastructure, data science, machine learning, and cloud technologies.",
       "Practical experience across full-stack engineering, business collaboration, and problem-solving through project-based modules and international study.",
       "Activities: Tutoring — Programming Fundamentals.",
     ],
   },
 ];
-

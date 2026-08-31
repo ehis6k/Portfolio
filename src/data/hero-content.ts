@@ -26,8 +26,8 @@ export interface HeroContent {
 export const heroContent: HeroContent = {
   headline: "Scalable backends and interactive systems.",
   subheadline:
-    "CS graduate and Software Engineer Intern at **Utonomy**. I work across backend architecture and responsive frontends.",
-  status: "Currently: BASc Cum Laude · Software Engineer Intern @ Fujifilm & Utonomy",
+    "CS graduate (Cum Laude) and Software Engineer at **Carecogni**. I work across Python backends, Dagster ETL, and React frontends.",
+  status: "Currently: Software Engineer @ Carecogni · BASc Cum Laude",
   ctas: [
     {
       label: "View Projects",
@@ -42,7 +42,7 @@ export const heroContent: HeroContent = {
   ],
   profileImage: {
     src: "/assets/img/profile/new_profile_pic.jpeg",
-    alt: "Portrait of Gabriel Uwaila, Backend Engineer and Applied Computer Science graduate",
+    alt: "Portrait of Gabriel Uwaila, Software Engineer at Carecogni",
   },
 };
 

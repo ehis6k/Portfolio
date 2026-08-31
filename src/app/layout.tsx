@@ -22,20 +22,29 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gabriel Uwaila - Full-stack / Backend Engineer",
+  title: "Gabriel Uwaila - Software Engineer",
   description:
-    "Backend-focused portfolio and engineering journal. Full-stack developer specializing in Spring Boot, .NET 9, and React. Featured case study: Asset Management System built with .NET 9 and Blazor Server.",
+    "Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. Python, Dagster, SQLAlchemy, React. Previously Fujifilm and Utonomy.",
   keywords: [
     "Gabriel Uwaila",
+    "Software Engineer",
+    "Carecogni",
     "Full-stack Developer",
     "Backend Engineer",
+    "Python",
+    "Dagster",
+    "SQLAlchemy",
+    "React",
     "Spring Boot",
     ".NET 9",
-    "React",
     "Blazor Server",
-    "Software Engineer",
+    "Fujifilm",
+    "Utonomy",
+    "MCP",
+    "Ollama",
+    "Qdrant",
     "Portfolio",
-    "Belgium",
+    "Netherlands",
   ],
   authors: [{ name: "Gabriel Uwaila" }],
   creator: "Gabriel Uwaila",
@@ -43,24 +52,24 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://gabrieluwaila.com",
-    title: "Gabriel Uwaila - Full-stack / Backend Engineer",
+    title: "Gabriel Uwaila - Software Engineer",
     description:
-      "Backend-focused portfolio and engineering journal. Full-stack developer specializing in Spring Boot, .NET 9, and React.",
+      "Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. Python, Dagster, SQLAlchemy, React.",
     siteName: "Gabriel Uwaila Portfolio",
     images: [
       {
         url: "/assets/img/profile/profile_pic.jpeg",
         width: 1200,
         height: 630,
-        alt: "Gabriel Uwaila - Full-stack / Backend Engineer",
+        alt: "Gabriel Uwaila - Software Engineer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gabriel Uwaila - Full-stack / Backend Engineer",
+    title: "Gabriel Uwaila - Software Engineer",
     description:
-      "Backend-focused portfolio and engineering journal. Full-stack developer specializing in Spring Boot, .NET 9, and React.",
+      "Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. Python, Dagster, SQLAlchemy, React.",
     images: ["/assets/img/profile/profile_pic.jpeg"],
   },
   robots: {

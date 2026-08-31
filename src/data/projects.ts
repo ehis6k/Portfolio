@@ -18,7 +18,7 @@ export const projects: Project[] = [
     summary:
       "Asset lifecycle platform for Fujifilm Europe's IT inventory and infrastructure visibility.",
     role: "Full-stack Developer",
-    status: "in-progress",
+    status: "completed",
     tags: ["Featured", "Enterprise", "Internal"],
     stack: [".NET 9", "Blazor Server", "C#", "SQL Server", "Active Directory"],
     image: "/assets/img/fujifilm/dev_work.jpeg",
@@ -46,7 +46,85 @@ export const projects: Project[] = [
         "Automated asset discovery reduces manual data entry overhead",
         "Role-based access control ensures proper security boundaries",
         "Transaction history provides audit trail for compliance",
-        "Currently in pilot phase with positive stakeholder feedback",
+        "Shipped into Fujifilm Europe IT operations with role-based access and an audit trail",
+      ],
+    },
+  },
+  {
+    id: "carecogni-platform",
+    name: "Carecogni Platform",
+    slug: "carecogni-platform",
+    summary:
+      "Healthcare data platform: Dagster ETL, SQLAlchemy on PostgreSQL, Pydantic models, and a React frontend. Packaged with Poetry.",
+    role: "Software Engineer",
+    status: "in-progress",
+    tags: ["ETL", "Python", "Healthcare", "Full-time"],
+    stack: [
+      "Python",
+      "Dagster",
+      "SQLAlchemy",
+      "Alembic",
+      "PostgreSQL",
+      "Pydantic",
+      "Poetry",
+      "React",
+    ],
+    image: "/assets/img/carecogni/logo.svg",
+    imageAlt: "Carecogni logo",
+    gallery: ["/assets/img/carecogni/logo.svg"],
+    featured: false,
+    links: {},
+    caseStudy: {
+      problem:
+        "Carecogni needs reliable ETL and typed backend services for healthcare data, with a React portal on top.",
+      constraints: [
+        "Python services packaged with Poetry",
+        "Dagster as the orchestrator for ETL and background jobs",
+        "SQLAlchemy and Alembic against PostgreSQL",
+        "Pydantic for request and domain models",
+        "React frontend for the portal",
+      ],
+      architecture:
+        "Dagster orchestrates document ingestion and ETL. Backend services use SQLAlchemy with Alembic migrations on PostgreSQL, Pydantic for validation, and Poetry for packaging. The portal is a React frontend.",
+      results: [
+        "Shipping platform work as a full-time software engineer in Utrecht",
+      ],
+    },
+  },
+  {
+    id: "fujifilm-onprem-ai",
+    name: "On-premises AI Assistant",
+    slug: "fujifilm-onprem-ai",
+    summary:
+      "Local RAG assistant for Fujifilm internal docs. Fully offline with Ollama, Qwen3, and Qdrant so nothing leaves the building.",
+    role: "Software Engineer Intern",
+    status: "completed",
+    tags: ["AI", "RAG", "On-prem", "Qdrant"],
+    stack: ["Ollama", "Qwen3", "Qdrant", "RAG", "Ubuntu", "IIS"],
+    image: "/assets/img/fujifilm/dev_work2.jpeg",
+    imageAlt:
+      "Development workstation used while building Fujifilm on-premises AI assistant",
+    gallery: [
+      "/assets/img/fujifilm/dev_work2.jpeg",
+      "/assets/img/fujifilm/dev_work3.jpeg",
+    ],
+    featured: false,
+    links: {},
+    caseStudy: {
+      problem:
+        "Internal documentation is hard to search, and cloud LLM tools are off-limits because company data cannot leave the building.",
+      constraints: [
+        "Fully on-premises: no cloud APIs, no data egress",
+        "Must answer questions from existing internal documents",
+        "Local inference with Ollama and Qwen3",
+        "Qdrant as the vector store for retrieval",
+      ],
+      architecture:
+        "Local inference with Ollama serving Qwen3. Documents are chunked and indexed in Qdrant for retrieval-augmented generation. Queries retrieve relevant passages, then the local model answers from that context only. Deployments automated via a git-to-IIS CI/CD pipeline on Ubuntu.",
+      results: [
+        "On-prem RAG assistant for internal Q&A over company docs",
+        "Qdrant vector index for retrieval, nothing leaves the building",
+        "CI/CD from git to IIS replaced manual deployments",
       ],
     },
   },
@@ -69,6 +147,7 @@ export const projects: Project[] = [
       "Docker",
       "Scaleway",
       "GitHub Actions",
+      "Linear",
     ],
     image: "/assets/img/utonomy/utonomy_logo.jpeg",
     imageAlt: "Utonomy logo, Solid-based personal data platform",

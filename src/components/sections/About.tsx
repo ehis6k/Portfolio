@@ -32,9 +32,10 @@ const About = () => {
                   <CardContent className="p-8">
                     <h3 className="text-2xl font-bold text-theme-primary mb-4">My Journey</h3>
                     <p className="text-theme-secondary leading-relaxed mb-4">
-                      Currently in my final year studying <strong className="text-blue-400">Applied Computer Science</strong> at 
-                      Karel de Grote University College, I've developed a strong foundation in software development 
-                      and a deep passion for creating innovative solutions.
+                      I graduated <strong className="text-blue-400">Cum Laude</strong> in{" "}
+                      <strong className="text-blue-400">Applied Computer Science</strong> from
+                      Karel de Grote University College (June 2026). I build backend systems,
+                      MCP tooling, and on-prem AI that stays inside the company network.
                     </p>
                     <p className="text-theme-secondary leading-relaxed">
                       My interests span both <strong className="text-blue-400">software development</strong> and 
@@ -50,10 +51,10 @@ const About = () => {
                   <CardContent className="p-8">
                     <h3 className="text-2xl font-bold text-theme-primary mb-4">Professional Experience</h3>
                     <p className="text-theme-secondary leading-relaxed mb-4">
-                      Currently interning at <strong className="text-blue-400">Fujifilm</strong>, where I'm developing 
-                      an Asset Management / CMDB tool using <strong className="text-blue-400">.NET and Blazor</strong>. 
-                      This experience has given me valuable insights into enterprise-level software development 
-                      and project management.
+                      Currently a Software Engineer at <strong className="text-blue-400">Carecogni</strong> in Utrecht
+                      (Python, Dagster, SQLAlchemy, React). Before that: on-prem RAG at{" "}
+                      <strong className="text-blue-400">Fujifilm</strong> (Ollama, Qwen3, Qdrant) and production MCP
+                      servers at <strong className="text-blue-400">Utonomy</strong>.
                     </p>
                   </CardContent>
                 </Card>
@@ -99,9 +100,8 @@ const About = () => {
                       <span className="text-blue-400">Now</span>
                     </h3>
                     <p className="text-theme-secondary leading-relaxed">
-                      Interning at Fujifilm, finishing my final year at KdG, and building my personal brand 
-                      through vlogging and tech projects. I'm focused on expanding my full-stack development 
-                      skills and preparing for the next step in my career.
+                      Software Engineer at Carecogni. Shipping ETL pipelines and platform services
+                      in Utrecht. Previously interned at Fujifilm and Utonomy.
                     </p>
                   </CardContent>
                 </Card>

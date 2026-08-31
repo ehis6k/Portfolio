@@ -1,6 +1,6 @@
 # Gabriel Uwaila - Portfolio Website
 
-A modern, responsive portfolio website showcasing my work as a final-year Computer Science student, Fujifilm intern, and aspiring full-stack developer. Built with Next.js 15, React 19, and cutting-edge web technologies.
+A modern, responsive portfolio website showcasing my work as an Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. Previously interned at Fujifilm and Utonomy. Built with Next.js 15, React 19, and cutting-edge web technologies.
 
 ## 🚀 Live Demo
 
@@ -115,9 +115,11 @@ Portfolio/
 ## 🎯 Key Highlights
 
 ### Professional Experience
-- **Fujifilm Internship**: Developing Asset Management/CMDB tool with .NET and Blazor
-- **Academic Excellence**: Final-year Applied Computer Science student at Karel de Grote University College
-- **Full-Stack Development**: Experience across frontend, backend, and enterprise applications
+- **Carecogni (Aug 2026 – Present)**: Software Engineer, healthcare data platform (Python, Dagster, SQLAlchemy, Pydantic, Poetry, React)
+- **Fujifilm Internship (Jul 2026 – Aug 2026)**: On-prem RAG assistant with Ollama, Qwen3, Qdrant; git-to-IIS CI/CD
+- **Utonomy Internship (Apr 2026 – Jun 2026)**: Production MCP servers (hive-mind, u-mind) on Scaleway
+- **Fujifilm Software Engineer & IT Assistant (Feb 2025 – Mar 2026)**: AI Shark phishing platform, Asset Management System
+- **Academic Excellence**: BASc Applied Computer Science, Cum Laude, Karel de Grote University College (2026)
 
 ### Technical Skills
 - **Frontend**: React, Next.js, TypeScript, Tailwind CSS
@@ -169,7 +171,7 @@ While this is a personal portfolio, I welcome feedback and suggestions! Feel fre
 
 **Gabriel Uwaila**
 - 📧 [Email](gabrieluwaila@gmail.com)
-- 💼 [LinkedIn](linkedin.com/in/gabrieluwaila)
+- 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-uwaila-183780242)
 - 🐙 [My Github](github.com/ehis6k)
 - 🎥 [My Youtuhbe Channel](https://www.youtube.com/@ehis6k)
 
@@ -181,4 +183,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Built with ❤️ by Gabriel Uwaila**
 
-*Final-year Computer Science student | Fujifilm Intern | Full-Stack Developer | Content Creator*
+*Applied Computer Science graduate (Cum Laude) | Software Engineer @ Carecogni*

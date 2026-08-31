@@ -2,19 +2,18 @@ import { Profile } from "./types";
 
 export const profile: Profile = {
   name: "Gabriel Uwaila",
-  role: "Full-stack / Backend Engineer",
-  location: "Belgium",
+  role: "Software Engineer",
+  location: "Utrecht, Netherlands",
   summary:
-    "Applied Computer Science graduate (Cum Laude, KdG 2026) and Software Engineer Intern at Fujifilm and Utonomy. I build production backend systems, MCP tooling, and full-stack apps.",
+    "Applied Computer Science graduate (Cum Laude, KdG 2026). Software Engineer at Carecogni. Previously interned at Fujifilm and Utonomy. I build backends, ETL pipelines, MCP tooling, and on-prem AI.",
   profileImage: "/assets/img/profile/new_profile_pic.jpeg",
-  now: "Building an asset management platform at Fujifilm with .NET 9.",
-  next: "Exploring distributed systems and cloud-native architectures.",
-  learning: "Learning Rust, advanced Spring Boot, and DDD.",
+  now: "Building ETL pipelines and platform services at Carecogni with Python, Dagster, SQLAlchemy, and React.",
+  next: "Owning more of the healthcare data platform: pipelines, models, and frontend.",
+  learning: "Dagster, SQLAlchemy, Alembic, and production Python packaging with Poetry.",
   links: {
     github: "https://github.com/ehis6k",
     linkedin: "https://www.linkedin.com/in/gabriel-uwaila-183780242",
     email: "mailto:gabrieluwaila@gmail.com",
-    resume: "/api/cv", // Using API route for CV download
+    resume: "/api/cv",
   },
 };
-

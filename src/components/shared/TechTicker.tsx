@@ -9,7 +9,10 @@ export interface TechTickerProps {
 
 // Modern tech stack - showcasing key technologies and tools
 const defaultTechStack = [
-  'Java / Spring Boot',
+  'Python / Dagster',
+  'SQLAlchemy',
+  'Pydantic',
+  'Poetry',
   'React / Next.js',
   'C# / .NET',
   'TypeScript / Node.js',
@@ -26,6 +29,9 @@ const defaultTechStack = [
   'Redis',
   'MongoDB',
   'LangChain',
+  'Ollama / Qwen3',
+  'Qdrant',
+  'RAG',
   'Zod',
   'pnpm / Turborepo',
   'REST APIs',
