@@ -26,8 +26,8 @@ export interface HeroContent {
 export const heroContent: HeroContent = {
   headline: "Scalable backends and interactive systems.",
   subheadline:
-    "CS graduate (Cum Laude) and Software Engineer at **Carecogni**. I work across Python backends, Dagster ETL, and React frontends.",
-  status: "Currently: Software Engineer @ Carecogni · BASc Cum Laude",
+    "CS graduate (Cum Laude) and Software Engineer at **Carecogni**. I work across API development, platform observability, and system design.",
+  status: "Currently: Software Engineer @ Carecogni · APIs · Observability",
   ctas: [
     {
       label: "View Projects",

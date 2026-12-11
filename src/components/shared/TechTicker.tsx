@@ -9,8 +9,12 @@ export interface TechTickerProps {
 
 // Modern tech stack - showcasing key technologies and tools
 const defaultTechStack = [
-  'Python / Dagster',
+  'Python / FastAPI',
+  'Dagster',
   'SQLAlchemy',
+  'OpenTelemetry',
+  'Grafana',
+  'FHIR',
   'Pydantic',
   'Poetry',
   'React / Next.js',

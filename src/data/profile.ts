@@ -5,11 +5,11 @@ export const profile: Profile = {
   role: "Software Engineer",
   location: "Utrecht, Netherlands",
   summary:
-    "Applied Computer Science graduate (Cum Laude, KdG 2026). Software Engineer at Carecogni. Previously interned at Fujifilm and Utonomy. I build backends, ETL pipelines, MCP tooling, and on-prem AI.",
+    "Applied Computer Science graduate (Cum Laude, KdG 2026). Software Engineer at Carecogni. I work across API development, platform observability, and system design on a healthcare data platform.",
   profileImage: "/assets/img/profile/new_profile_pic.jpeg",
-  now: "Building ETL pipelines and platform services at Carecogni with Python, Dagster, SQLAlchemy, and React.",
-  next: "Owning more of the healthcare data platform: pipelines, models, and frontend.",
-  learning: "Dagster, SQLAlchemy, Alembic, and production Python packaging with Poetry.",
+  now: "Building APIs and platform observability at Carecogni (SLIs, Grafana, OpenTelemetry), plus chatbot and FHIR integration work.",
+  next: "Deepen system design and production reliability on the healthcare data platform.",
+  learning: "FHIR integrations, OpenTelemetry, and Grafana SLI dashboards.",
   links: {
     github: "https://github.com/ehis6k",
     linkedin: "https://www.linkedin.com/in/gabriel-uwaila-183780242",

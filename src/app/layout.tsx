@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Gabriel Uwaila - Software Engineer",
   description:
-    "Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. Python, Dagster, SQLAlchemy, React. Previously Fujifilm and Utonomy.",
+    "Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. APIs, platform observability, and system design on a healthcare data platform.",
   keywords: [
     "Gabriel Uwaila",
     "Software Engineer",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     url: "https://gabrieluwaila.com",
     title: "Gabriel Uwaila - Software Engineer",
     description:
-      "Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. Python, Dagster, SQLAlchemy, React.",
+      "Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. APIs, platform observability, and system design.",
     siteName: "Gabriel Uwaila Portfolio",
     images: [
       {
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Gabriel Uwaila - Software Engineer",
     description:
-      "Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. Python, Dagster, SQLAlchemy, React.",
+      "Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. APIs, platform observability, and system design.",
     images: ["/assets/img/profile/profile_pic.jpeg"],
   },
   robots: {

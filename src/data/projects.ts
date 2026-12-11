@@ -55,12 +55,13 @@ export const projects: Project[] = [
     name: "Carecogni Platform",
     slug: "carecogni-platform",
     summary:
-      "Healthcare data platform: Dagster ETL, SQLAlchemy on PostgreSQL, Pydantic models, and a React frontend. Packaged with Poetry.",
+      "Healthcare data platform work: APIs, ETL, platform observability, and React portals. Packaged with Poetry.",
     role: "Software Engineer",
     status: "in-progress",
-    tags: ["ETL", "Python", "Healthcare", "Full-time"],
+    tags: ["APIs", "Observability", "Healthcare", "Full-time"],
     stack: [
       "Python",
+      "FastAPI",
       "Dagster",
       "SQLAlchemy",
       "Alembic",
@@ -68,6 +69,10 @@ export const projects: Project[] = [
       "Pydantic",
       "Poetry",
       "React",
+      "OpenTelemetry",
+      "Grafana",
+      "Terraform",
+      "FHIR",
     ],
     image: "/assets/img/carecogni/logo.svg",
     imageAlt: "Carecogni logo",
@@ -76,18 +81,18 @@ export const projects: Project[] = [
     links: {},
     caseStudy: {
       problem:
-        "Carecogni needs reliable ETL and typed backend services for healthcare data, with a React portal on top.",
+        "Healthcare organisations need dependable data platforms: typed APIs, reliable pipelines, and clear production monitoring.",
       constraints: [
         "Python services packaged with Poetry",
-        "Dagster as the orchestrator for ETL and background jobs",
+        "Dagster for ETL and background jobs",
         "SQLAlchemy and Alembic against PostgreSQL",
-        "Pydantic for request and domain models",
-        "React frontend for the portal",
+        "Observability with OpenTelemetry and Grafana SLIs",
+        "React portals for customer-facing apps",
       ],
       architecture:
-        "Dagster orchestrates document ingestion and ETL. Backend services use SQLAlchemy with Alembic migrations on PostgreSQL, Pydantic for validation, and Poetry for packaging. The portal is a React frontend.",
+        "Backend services use FastAPI, SQLAlchemy, Alembic, and Pydantic. Dagster runs ETL. Telemetry flows through OpenTelemetry into Grafana for availability, capacity, latency, and error SLIs. Portals are React.",
       results: [
-        "Shipping platform work as a full-time software engineer in Utrecht",
+        "Shipping API, observability, and integration work as a full-time software engineer in Utrecht",
       ],
     },
   },
