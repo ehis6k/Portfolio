@@ -101,7 +101,7 @@ const About = () => {
                     </h3>
                     <p className="text-theme-secondary leading-relaxed">
                       Software Engineer at Carecogni. Shipping APIs, observability (SLIs, Grafana),
-                      and AI features in Utrecht. Previously interned at Fujifilm and Utonomy.
+                      and website deployments in Utrecht. Previously interned at Fujifilm and Utonomy.
                     </p>
                   </CardContent>
                 </Card>

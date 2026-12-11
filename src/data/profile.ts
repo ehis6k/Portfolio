@@ -7,7 +7,7 @@ export const profile: Profile = {
   summary:
     "Applied Computer Science graduate (Cum Laude, KdG 2026). Software Engineer at Carecogni. I work across API development, platform observability, and system design on a healthcare data platform.",
   profileImage: "/assets/img/profile/new_profile_pic.jpeg",
-  now: "Building APIs and platform observability at Carecogni (SLIs, Grafana, OpenTelemetry), plus chatbot and FHIR integration work.",
+  now: "Building APIs and platform observability at Carecogni (SLIs, Grafana, OpenTelemetry), plus website deployments with CI/CD and Terraform.",
   next: "Deepen system design and production reliability on the healthcare data platform.",
   learning: "FHIR integrations, OpenTelemetry, and Grafana SLI dashboards.",
   links: {
