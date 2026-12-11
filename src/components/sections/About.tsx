@@ -51,10 +51,10 @@ const About = () => {
                   <CardContent className="p-8">
                     <h3 className="text-2xl font-bold text-theme-primary mb-4">Professional Experience</h3>
                     <p className="text-theme-secondary leading-relaxed mb-4">
-                      Currently a Software Engineer at <strong className="text-blue-400">Carecogni</strong> in Utrecht
-                      (Python, Dagster, SQLAlchemy, React). Before that: on-prem RAG at{" "}
-                      <strong className="text-blue-400">Fujifilm</strong> (Ollama, Qwen3, Qdrant) and production MCP
-                      servers at <strong className="text-blue-400">Utonomy</strong>.
+                      Currently a Software Engineer at <strong className="text-blue-400">Carecogni</strong> in Utrecht —
+                      APIs, platform observability, and system design on a healthcare data platform. Before that: on-prem
+                      RAG at <strong className="text-blue-400">Fujifilm</strong> (Ollama, Qwen3, Qdrant) and production
+                      MCP servers at <strong className="text-blue-400">Utonomy</strong>.
                     </p>
                   </CardContent>
                 </Card>
@@ -100,8 +100,8 @@ const About = () => {
                       <span className="text-blue-400">Now</span>
                     </h3>
                     <p className="text-theme-secondary leading-relaxed">
-                      Software Engineer at Carecogni. Shipping ETL pipelines and platform services
-                      in Utrecht. Previously interned at Fujifilm and Utonomy.
+                      Software Engineer at Carecogni. Shipping APIs, observability (SLIs, Grafana),
+                      and website deployments in Utrecht. Previously interned at Fujifilm and Utonomy.
                     </p>
                   </CardContent>
                 </Card>

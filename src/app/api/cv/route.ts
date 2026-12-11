@@ -8,7 +8,7 @@ export async function GET() {
       process.cwd(),
       'resources',
       'cv',
-      'Gabriel_Uwaila_-_Software_Engineer_Intern.pdf'
+      'Gabriel_Uwaila_-_Software_Engineer.pdf'
     )
 
     const fileBuffer = await fs.readFile(cvPath)
