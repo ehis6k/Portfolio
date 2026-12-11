@@ -55,14 +55,13 @@ export const projects: Project[] = [
     name: "Carecogni Platform",
     slug: "carecogni-platform",
     summary:
-      "Healthcare data platform work: APIs, ETL, platform observability, and React portals. Packaged with Poetry.",
+      "Healthcare data platform work: APIs, platform observability, website deploys, and React portals. Packaged with Poetry.",
     role: "Software Engineer",
     status: "in-progress",
     tags: ["APIs", "Observability", "Healthcare", "Full-time"],
     stack: [
       "Python",
       "FastAPI",
-      "Dagster",
       "SQLAlchemy",
       "Alembic",
       "PostgreSQL",
@@ -81,18 +80,18 @@ export const projects: Project[] = [
     links: {},
     caseStudy: {
       problem:
-        "Healthcare organisations need dependable data platforms: typed APIs, reliable pipelines, and clear production monitoring.",
+        "Healthcare organisations need dependable data platforms: typed APIs, clear production monitoring, and reliable deploys.",
       constraints: [
         "Python services packaged with Poetry",
-        "Dagster for ETL and background jobs",
         "SQLAlchemy and Alembic against PostgreSQL",
         "Observability with OpenTelemetry and Grafana SLIs",
+        "CI/CD and Terraform on Azure",
         "React portals for customer-facing apps",
       ],
       architecture:
-        "Backend services use FastAPI, SQLAlchemy, Alembic, and Pydantic. Dagster runs ETL. Telemetry flows through OpenTelemetry into Grafana for availability, capacity, latency, and error SLIs. Portals are React.",
+        "Backend services use FastAPI, SQLAlchemy, Alembic, and Pydantic. Telemetry flows through OpenTelemetry into Grafana for availability, capacity, latency, and error SLIs. Portals are React; deploys use CI/CD and Terraform.",
       results: [
-        "Shipping API, observability, and integration work as a full-time software engineer in Utrecht",
+        "Shipping API, observability, and deployment work as a full-time software engineer in Utrecht",
       ],
     },
   },

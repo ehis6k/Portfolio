@@ -13,7 +13,7 @@ export const experience: ExperienceItem[] = [
       "Design data models and APIs for healthcare applications; ship backend features with role-scoped access.",
       "Build platform observability: SLIs for availability, capacity, latency and errors; Grafana dashboards and alerts on OpenTelemetry data.",
       "Own website deployments: CI/CD pipelines and Terraform infrastructure on Azure, plus FHIR-oriented integrations.",
-      "Tech stack: Python, FastAPI, Dagster, SQLAlchemy, Alembic, PostgreSQL, Pydantic, Poetry, React, OpenTelemetry, Grafana, Terraform, Azure, FHIR.",
+      "Tech stack: Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, Pydantic, Poetry, React, OpenTelemetry, Grafana, Terraform, Azure, FHIR.",
     ],
   },
   {

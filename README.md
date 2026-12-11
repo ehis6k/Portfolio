@@ -115,7 +115,7 @@ Portfolio/
 ## 🎯 Key Highlights
 
 ### Professional Experience
-- **Carecogni (Aug 2026 – Present)**: Software Engineer — APIs, platform observability, system design (Python, Dagster, OpenTelemetry, Grafana, FHIR, React)
+- **Carecogni (Aug 2026 – Present)**: Software Engineer — APIs, platform observability, system design (Python, OpenTelemetry, Grafana, FHIR, React)
 - **Fujifilm Internship (Jul 2026 – Aug 2026)**: On-prem RAG assistant with Ollama, Qwen3, Qdrant; git-to-IIS CI/CD
 - **Utonomy Internship (Apr 2026 – Jun 2026)**: Production MCP servers (hive-mind, u-mind) on Scaleway
 - **Fujifilm Software Engineer & IT Assistant (Feb 2025 – Mar 2026)**: AI Shark phishing platform, Asset Management System

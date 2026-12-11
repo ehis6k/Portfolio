@@ -32,7 +32,6 @@ export const metadata: Metadata = {
     "Full-stack Developer",
     "Backend Engineer",
     "Python",
-    "Dagster",
     "SQLAlchemy",
     "React",
     "Spring Boot",

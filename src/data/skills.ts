@@ -5,7 +5,7 @@ export const skills: SkillGroup[] = [
     id: "backend",
     category: "Backend",
     description:
-      "REST APIs and data models with Python, FastAPI, Java, Spring Boot, and .NET. ETL with Dagster and SQLAlchemy.",
+      "REST APIs and data models with Python, FastAPI, Java, Spring Boot, and .NET. Persistence with SQLAlchemy.",
     tools: [
       "Java",
       "Spring Boot",
@@ -15,7 +15,6 @@ export const skills: SkillGroup[] = [
       "Blazor Server",
       "Python",
       "FastAPI",
-      "Dagster",
       "SQLAlchemy",
       "Alembic",
       "Pydantic",
