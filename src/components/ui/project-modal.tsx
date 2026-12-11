@@ -40,6 +40,15 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
                 >
                   {project.status === "completed" ? "Completed" : "In Progress"}
                 </Badge>
+                {project.affiliation && (
+                  <Badge
+                    variant="outline"
+                    className="text-xs"
+                    title={project.affiliation}
+                  >
+                    University project · KdG
+                  </Badge>
+                )}
                 {project.tags.map((tag) => (
                   <Badge key={tag} variant="outline" className="text-xs">
                     {tag}

@@ -203,6 +203,7 @@ export const projects: Project[] = [
       "BanditGames microservices architecture diagram showing backend, frontend, and AI services orchestration",
     gallery: ["/assets/img/kdg/BanditGames.JPG"],
     featured: false,
+    affiliation: "Karel de Grote University College",
     links: {
       github: "https://github.com/ehis6k",
     },
@@ -246,6 +247,7 @@ export const projects: Project[] = [
     imageAlt:
       "Multi-agent system simulation interface showing agent interactions and learning progress",
     featured: false,
+    affiliation: "Karel de Grote University College",
     links: {
       github: "https://github.com/ehis6k",
     },
@@ -264,6 +266,7 @@ export const projects: Project[] = [
     imageAlt:
       "CI/CD pipeline dashboard and application interface showing automated deployment status",
     featured: false,
+    affiliation: "Karel de Grote University College",
     links: {
       github: "https://github.com/ehis6k",
     },
@@ -288,6 +291,7 @@ export const projects: Project[] = [
     imageAlt:
       "EvaleBike evaluation platform dashboard showing telemetry data from electric bike test benches",
     featured: false,
+    affiliation: "Karel de Grote University College",
     links: {
       // Internal project
     },
@@ -306,6 +310,7 @@ export const projects: Project[] = [
     imageAlt:
       "Neural network training curves and reinforcement learning agent performance metrics",
     featured: false,
+    affiliation: "Karel de Grote University College",
     links: {
       github: "https://github.com/ehis6k",
     },

@@ -56,6 +56,8 @@ export interface Project {
   gallery?: string[]; // Array of paths to images for the carousel
   modalDetails?: string; // Optional detailed text for the modal
   featured?: boolean;
+  /** School affiliation when this is coursework / a university project */
+  affiliation?: string;
   links: {
     github?: string;
     demo?: string;
