@@ -58,6 +58,15 @@ export function ProjectCard({ project, className, onClick }: ProjectCardProps) {
             <div className="flex-1 min-w-0">
               <CardTitle className="group-hover:text-primary transition-colors">{project.name}</CardTitle>
               <p className="text-xs text-muted-foreground mt-1">{project.role}</p>
+              {project.affiliation && (
+                <Badge
+                  variant="outline"
+                  className="mt-2 text-[10px] font-medium tracking-wide"
+                  title={project.affiliation}
+                >
+                  University project · KdG
+                </Badge>
+              )}
             </div>
             <Badge
               variant={
