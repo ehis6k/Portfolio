@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     siteName: "Gabriel Uwaila Portfolio",
     images: [
       {
-        url: "/assets/img/profile/profile_pic.jpeg",
+        url: "/assets/img/profile/og_portrait.jpeg",
         width: 1200,
         height: 630,
         alt: "Gabriel Uwaila - Software Engineer",
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     title: "Gabriel Uwaila - Software Engineer",
     description:
       "Applied Computer Science graduate (Cum Laude) and Software Engineer at Carecogni. APIs, platform observability, and system design.",
-    images: ["/assets/img/profile/profile_pic.jpeg"],
+    images: ["/assets/img/profile/og_portrait.jpeg"],
   },
   robots: {
     index: true,

@@ -41,7 +41,7 @@ export const heroContent: HeroContent = {
     },
   ],
   profileImage: {
-    src: "/assets/img/profile/new_profile_pic.jpeg",
+    src: "/assets/img/profile/profile_portrait.jpeg",
     alt: "Portrait of Gabriel Uwaila, Software Engineer at Carecogni",
   },
 };
