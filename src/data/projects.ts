@@ -51,51 +51,6 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "carecogni-platform",
-    name: "Carecogni Platform",
-    slug: "carecogni-platform",
-    summary:
-      "Healthcare data platform work: APIs, platform observability, website deploys, and React portals. Packaged with Poetry.",
-    role: "Software Engineer",
-    status: "in-progress",
-    tags: ["APIs", "Observability", "Healthcare", "Full-time"],
-    stack: [
-      "Python",
-      "FastAPI",
-      "SQLAlchemy",
-      "Alembic",
-      "PostgreSQL",
-      "Pydantic",
-      "Poetry",
-      "React",
-      "OpenTelemetry",
-      "Grafana",
-      "Terraform",
-      "FHIR",
-    ],
-    image: "/assets/img/carecogni/logo.svg",
-    imageAlt: "Carecogni logo",
-    gallery: ["/assets/img/carecogni/logo.svg"],
-    featured: false,
-    links: {},
-    caseStudy: {
-      problem:
-        "Healthcare organisations need dependable data platforms: typed APIs, clear production monitoring, and reliable deploys.",
-      constraints: [
-        "Python services packaged with Poetry",
-        "SQLAlchemy and Alembic against PostgreSQL",
-        "Observability with OpenTelemetry and Grafana SLIs",
-        "CI/CD and Terraform on Azure",
-        "React portals for customer-facing apps",
-      ],
-      architecture:
-        "Backend services use FastAPI, SQLAlchemy, Alembic, and Pydantic. Telemetry flows through OpenTelemetry into Grafana for availability, capacity, latency, and error SLIs. Portals are React; deploys use CI/CD and Terraform.",
-      results: [
-        "Shipping API, observability, and deployment work as a full-time software engineer in Utrecht",
-      ],
-    },
-  },
-  {
     id: "fujifilm-onprem-ai",
     name: "On-premises AI Assistant",
     slug: "fujifilm-onprem-ai",
