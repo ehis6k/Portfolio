@@ -5,14 +5,13 @@ import { ExternalLink, Github } from "lucide-react"
 import {
   Dialog,
   DialogContent,
+  DialogDescription,
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog"
 import { Button } from "@/components/ui/button"
 import { ProjectGalleryCarousel } from "@/components/ui/project-gallery-carousel"
 import type { Project } from "@/data/types"
-import { hasOwnImage } from "@/data/projects"
-import { cn } from "@/lib/utils"
 
 interface ProjectModalProps {
   project: Project | null
@@ -23,21 +22,21 @@ interface ProjectModalProps {
 export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps) {
   if (!project) return null
 
-  const pictured = hasOwnImage(project)
   const images = project.gallery && project.gallery.length > 0 
     ? project.gallery 
     : [project.image]
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className={cn("w-[95vw] h-[90vh] sm:h-auto max-h-[90vh] overflow-y-auto p-0 gap-0", pictured ? "max-w-6xl" : "max-w-2xl")}>
-        <div className={cn("grid grid-cols-1 h-full", pictured && "lg:grid-cols-2 lg:h-[600px]")}>
+      <DialogContent className={"w-[95vw] h-[90vh] sm:h-auto max-h-[90vh] max-w-6xl overflow-y-auto p-0 gap-0"}>
+        <div className={"grid grid-cols-1 h-full lg:grid-cols-2 lg:h-[600px]"}>
           {/* Left Column: Text Content (half) */}
           <div className="col-span-1 flex h-full flex-col p-6 lg:overflow-y-auto lg:p-8">
             <DialogHeader className="p-0 mb-6 text-left">
               <DialogTitle className="pr-10 text-2xl">
                 {project.name}
               </DialogTitle>
+              <DialogDescription className="sr-only">{project.summary}</DialogDescription>
               <p className="mt-2 text-ink-2">{project.role}</p>
               <p className="text-sm text-muted" title={project.affiliation}>
                 {project.status === "completed" ? "Completed" : "In Progress"}
@@ -101,15 +100,13 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
           </div>
 
           {/* Right Column: Carousel (half) */}
-          {pictured && (
-            <div className="col-span-1 p-6 lg:p-8 flex items-center justify-center bg-paper-2">
-              <ProjectGalleryCarousel 
-                images={images} 
-                projectName={project.name} 
-                className="h-full max-h-[500px]"
-              />
-            </div>
-          )}
+          <div className="col-span-1 p-6 lg:p-8 flex items-center justify-center bg-paper-2">
+            <ProjectGalleryCarousel 
+              images={images} 
+              projectName={project.name} 
+              className="h-full max-h-[500px]"
+            />
+          </div>
         </div>
       </DialogContent>
     </Dialog>

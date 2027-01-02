@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { hasOwnImage, projects } from "@/data/projects";
+import { projects } from "@/data/projects";
 import { H2, Lead } from "@/components/ui/typography";
 import { ProjectCard } from "@/components/ui/project-card";
 import { ProjectModal } from "@/components/ui/project-modal";
@@ -15,10 +15,7 @@ export function ProjectArchiveSection() {
     return null;
   }
 
-  // Two large, then rows of three. Projects without their own photo yet close the
-  // section in type and move up by themselves once `image` points at a new file.
-  const pictured = secondary.filter(hasOwnImage);
-  const inType = secondary.filter((p) => !hasOwnImage(p));
+  // Two large, then rows of three.
 
   return (
     <section
@@ -34,7 +31,7 @@ export function ProjectArchiveSection() {
         </div>
 
         <div className="mt-16 grid gap-x-(--gap-columns) gap-y-16 lg:grid-cols-6">
-          {pictured.map((project, index) => (
+          {secondary.map((project, index) => (
             <ProjectCard
               key={project.id}
               project={project}
@@ -43,19 +40,6 @@ export function ProjectArchiveSection() {
             />
           ))}
         </div>
-
-        {inType.length > 0 && (
-          <div className="mt-16 grid gap-x-(--gap-columns) gap-y-12 lg:grid-cols-3">
-            {inType.map((project) => (
-              <ProjectCard
-                key={project.id}
-                project={project}
-                className="border-t border-ink pt-6"
-                onClick={() => setSelectedProject(project)}
-              />
-            ))}
-          </div>
-        )}
       </div>
 
       <ProjectModal 

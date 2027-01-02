@@ -4,7 +4,6 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { ExternalLink, Github, Maximize2 } from "lucide-react";
 import type { Project } from "@/data/types";
-import { hasOwnImage } from "@/data/projects";
 import { cn } from "@/lib/utils";
 
 interface ProjectCardProps {
@@ -22,21 +21,19 @@ export function ProjectCard({ project, className, onClick }: ProjectCardProps) {
       className={cn("group flex cursor-pointer flex-col", className)}
       onClick={onClick}
     >
-      {hasOwnImage(project) && (
-        <div
-          data-slot={project.slug}
-          data-alt={project.imageAlt}
-          className="mb-5 aspect-[4/3] rounded-card"
-        >
-          <Image
-            src={project.image}
-            alt={project.imageAlt}
-            fill
-            sizes="(min-width: 64rem) 640px, (min-width: 48rem) 50vw, 100vw"
-            className="object-cover"
-          />
-        </div>
-      )}
+      <div
+        data-slot={project.slug}
+        data-alt={project.imageAlt}
+        className="mb-5 aspect-[4/3] rounded-card"
+      >
+        <Image
+          src={project.image}
+          alt={project.imageAlt}
+          fill
+          sizes="(min-width: 64rem) 640px, (min-width: 48rem) 50vw, 100vw"
+          className="object-cover"
+        />
+      </div>
 
       <div className="flex items-start justify-between gap-4">
         <h3 className="decoration-1 underline-offset-4 group-hover:underline">{project.name}</h3>

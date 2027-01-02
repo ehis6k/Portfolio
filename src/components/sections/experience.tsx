@@ -19,9 +19,9 @@ function Group({ title, items }: { title: string; items: ExperienceItem[] }) {
             open={item.id === experience[0].id}
             className="group border-t border-rule"
           >
-            <summary className="grid cursor-pointer list-none grid-cols-[minmax(0,1fr)_auto] items-start gap-x-6 gap-y-1 py-7 transition-colors duration-200 hover:bg-paper-2 active:bg-paper-3 md:grid-cols-[minmax(0,5fr)_minmax(0,2fr)_auto]">
+            <summary aria-labelledby={`role-${item.id}`} className="grid cursor-pointer list-none grid-cols-[minmax(0,1fr)_auto] items-start gap-x-6 gap-y-1 py-7 transition-colors duration-200 hover:bg-paper-2 active:bg-paper-3 md:grid-cols-[minmax(0,5fr)_minmax(0,2fr)_auto]">
               <div>
-                <h4 className="font-display text-title leading-tight text-balance">{item.role}</h4>
+                <h4 id={`role-${item.id}`} className="font-display text-title leading-tight text-balance">{item.role}</h4>
                 <p className="mt-2 text-ink-2">{item.company}</p>
                 {item.location && <p className="text-sm text-muted">{item.location}</p>}
               </div>

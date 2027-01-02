@@ -58,7 +58,7 @@ export default function HeroSection({
             nextSection?.scrollIntoView({ behavior: 'smooth', block: 'start' });
           }}
           className="absolute bottom-0 left-[60%] z-2 hidden size-14 cursor-pointer items-center justify-center bg-paper text-ink transition-colors duration-200 hover:text-accent focus-visible:-outline-offset-4 active:text-accent lg:flex"
-          aria-label="Scroll to next section"
+          aria-label="Scroll to projects"
         >
           <ChevronDown className="size-6" aria-hidden="true" />
         </button>

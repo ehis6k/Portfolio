@@ -289,12 +289,3 @@ export const projects: Project[] = [
     },
   },
 ];
-
-/**
- * False while a project still borrows another project's photo as a placeholder.
- * Give the project its own `image` and its picture appears by itself.
- */
-export const hasOwnImage = (project: Project) =>
-  !projects.some(
-    (other) => other.id !== project.id && other.gallery?.includes(project.image)
-  );
