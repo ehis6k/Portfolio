@@ -3,7 +3,7 @@ import { experience } from "@/data/experience";
 import type { ExperienceItem } from "@/data/types";
 import { H2 } from "@/components/ui/typography";
 
-function dates(item: ExperienceItem) {
+function dates(item: Pick<ExperienceItem, "type" | "start" | "end">) {
   if (item.type === "work") return `${item.start} to ${item.end}`;
   return item.end !== "Present" ? `Class of ’${item.end.slice(-2)}` : item.end;
 }
@@ -13,7 +13,7 @@ function Group({ title, items }: { title: string; items: ExperienceItem[] }) {
     <div className="mt-16 grid gap-x-(--gap-columns) gap-y-6 lg:grid-cols-12">
       <h3 className="lg:col-span-3 lg:pt-7">{title}</h3>
       <div className="border-b border-rule lg:col-span-9">
-        {items.map((item) => (
+        {items.map(({ highlights: [lead, ...rest], ...item }) => (
           <details
             key={item.id}
             open={item.id === experience[0].id}
@@ -30,9 +30,10 @@ function Group({ title, items }: { title: string; items: ExperienceItem[] }) {
                 className="size-6 transition-transform duration-200 ease-out group-open:rotate-180 max-md:col-start-2 max-md:row-start-1"
                 aria-hidden="true"
               />
+              <p className="col-span-full mt-4 max-w-[65ch] text-ink-2">{lead}</p>
             </summary>
             <ul className="max-w-[65ch] list-disc space-y-3 pb-8 pl-5 text-ink-2 marker:text-teal-ink">
-              {item.highlights.map((highlight) => (
+              {rest.map((highlight) => (
                 <li key={highlight}>{highlight}</li>
               ))}
             </ul>

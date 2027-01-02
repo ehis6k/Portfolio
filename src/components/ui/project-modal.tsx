@@ -31,8 +31,8 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className={cn("w-[95vw] h-[90vh] sm:h-auto max-h-[90vh] overflow-y-auto p-0 gap-0", pictured ? "max-w-6xl" : "max-w-2xl")}>
-        <div className={cn("grid grid-cols-1 h-full", pictured && "lg:grid-cols-3 lg:h-[600px]")}>
-          {/* Left Column: Text Content (1/3 width) */}
+        <div className={cn("grid grid-cols-1 h-full", pictured && "lg:grid-cols-2 lg:h-[600px]")}>
+          {/* Left Column: Text Content (half) */}
           <div className="col-span-1 flex h-full flex-col p-6 lg:overflow-y-auto lg:p-8">
             <DialogHeader className="p-0 mb-6 text-left">
               <DialogTitle className="pr-10 text-2xl">
@@ -70,10 +70,10 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
                   </h4>
                   <div className="space-y-3 text-ink-2">
                     <p>
-                      <strong className="font-medium text-ink">Problem:</strong> {project.caseStudy.problem.substring(0, 100)}…
+                      <strong className="font-medium text-ink">Problem:</strong> {project.caseStudy.problem}
                     </p>
                     <p>
-                      <strong className="font-medium text-ink">Architecture:</strong> {project.caseStudy.architecture.substring(0, 100)}…
+                      <strong className="font-medium text-ink">Architecture:</strong> {project.caseStudy.architecture}
                     </p>
                   </div>
                 </div>
@@ -100,9 +100,9 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
             </div>
           </div>
 
-          {/* Right Column: Carousel (2/3 width) */}
+          {/* Right Column: Carousel (half) */}
           {pictured && (
-            <div className="col-span-1 lg:col-span-2 p-6 lg:p-8 flex items-center justify-center bg-paper-2">
+            <div className="col-span-1 p-6 lg:p-8 flex items-center justify-center bg-paper-2">
               <ProjectGalleryCarousel 
                 images={images} 
                 projectName={project.name} 

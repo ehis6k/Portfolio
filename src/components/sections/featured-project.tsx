@@ -28,18 +28,19 @@ export function FeaturedProjectSection() {
               data-alt={featured.imageAlt}
               className="aspect-[4/3] rounded-card lg:aspect-[16/10]"
             >
+              {/* This photo file is mirrored (its screens read backwards): drop the flip with a new file */}
               <Image
                 src={featured.image}
                 alt={featured.imageAlt}
                 fill
                 sizes="(min-width: 64rem) 864px, 100vw"
-                className="object-cover object-[50%_62%]"
+                className="-scale-x-100 object-cover object-[50%_62%]"
               />
             </div>
             <figcaption className="mt-3 text-sm text-muted">Featured Case Study</figcaption>
           </figure>
 
-          <div className="flex flex-col justify-between gap-10 lg:col-span-4 lg:pb-8">
+          <div className="flex flex-col gap-10 lg:col-span-4 lg:self-center">
             <Lead>{featured.summary}</Lead>
             <div>
               <H3>Problem</H3>
