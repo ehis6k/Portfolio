@@ -72,7 +72,7 @@ export function ProjectGalleryCarousel({
 
   return (
     <div className={cn("relative flex flex-col w-full h-full group", className)}>
-      <div className="relative flex-1 w-full min-h-[300px] sm:min-h-[400px] overflow-hidden rounded-lg bg-slate-50 border border-slate-200">
+      <div className="relative flex-1 w-full min-h-[300px] sm:min-h-[400px] overflow-hidden rounded-card bg-paper-3">
         <AnimatePresence initial={false} custom={direction}>
           <motion.div
             key={currentIndex}
@@ -115,31 +115,31 @@ export function ProjectGalleryCarousel({
         {/* Navigation Buttons */}
         {safeImages.length > 1 && (
           <>
-            <div className="absolute left-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-200">
+            <div className="absolute left-2 top-1/2 -translate-y-1/2 z-10">
               <Button
                 variant="outline"
                 size="icon"
-                className="h-8 w-8 rounded-full bg-white/90 backdrop-blur-sm shadow-md text-slate-700 hover:bg-white hover:text-slate-900"
+                className="bg-paper hover:bg-paper-2"
                 onClick={(e) => {
                   e.stopPropagation()
                   paginate(-1)
                 }}
               >
-                <ChevronLeft className="h-4 w-4" />
+                <ChevronLeft className="size-5" aria-hidden="true" />
                 <span className="sr-only">Previous image</span>
               </Button>
             </div>
-            <div className="absolute right-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-200">
+            <div className="absolute right-2 top-1/2 -translate-y-1/2 z-10">
               <Button
                 variant="outline"
                 size="icon"
-                className="h-8 w-8 rounded-full bg-white/90 backdrop-blur-sm shadow-md text-slate-700 hover:bg-white hover:text-slate-900"
+                className="bg-paper hover:bg-paper-2"
                 onClick={(e) => {
                   e.stopPropagation()
                   paginate(1)
                 }}
               >
-                <ChevronRight className="h-4 w-4" />
+                <ChevronRight className="size-5" aria-hidden="true" />
                 <span className="sr-only">Next image</span>
               </Button>
             </div>
@@ -153,15 +153,16 @@ export function ProjectGalleryCarousel({
           {safeImages.map((img, index) => (
             <button
               key={index}
+              type="button"
               onClick={() => {
                 setDirection(index > currentIndex ? 1 : -1)
                 setCurrentIndex(index)
               }}
               className={cn(
-                "relative h-12 w-20 flex-shrink-0 overflow-hidden rounded-md border-2 transition-opacity",
+                "relative h-12 w-20 flex-shrink-0 overflow-hidden cursor-pointer rounded-card border-2",
                 currentIndex === index
-                  ? "border-primary ring-2 ring-primary/20"
-                  : "border-transparent opacity-60 hover:opacity-100"
+                  ? "border-ink"
+                  : "border-transparent hover:border-muted"
               )}
             >
               <Image

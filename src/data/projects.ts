@@ -60,7 +60,7 @@ export const projects: Project[] = [
     status: "completed",
     tags: ["AI", "RAG", "On-prem", "Qdrant"],
     stack: ["Ollama", "Qwen3", "Qdrant", "RAG", "Ubuntu", "IIS"],
-    image: "/assets/img/fujifilm/dev_work2.jpeg",
+    image: "/assets/img/fujifilm/dev_work3.jpeg",
     imageAlt:
       "Development workstation used while building Fujifilm on-premises AI assistant",
     gallery: [
@@ -276,3 +276,12 @@ export const projects: Project[] = [
     },
   },
 ];
+
+/**
+ * False while a project still borrows another project's photo as a placeholder.
+ * Give the project its own `image` and its picture appears by itself.
+ */
+export const hasOwnImage = (project: Project) =>
+  !projects.some(
+    (other) => other.id !== project.id && other.gallery?.includes(project.image)
+  );

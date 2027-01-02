@@ -1,10 +1,5 @@
-'use client'
-
-import { motion } from 'framer-motion'
-import { Code, ArrowRight, CheckCircle, Globe, Monitor, Smartphone, Plug, Wrench, LucideIcon } from 'lucide-react'
-import { FadeIn, SlideUp, StaggeredFadeIn } from '@/components/ui/animated-components'
-import { getSoftwareServices, type Service } from '@/lib/services'
-import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card'
+import { Code, Globe, Monitor, Smartphone, Plug, Wrench, LucideIcon } from 'lucide-react'
+import { getSoftwareServices } from '@/lib/services'
 import { Button } from '@/components/ui/button'
 import Link from 'next/link'
 
@@ -16,147 +11,70 @@ const iconMap: Record<string, LucideIcon> = {
   'debugging-fixes': Wrench
 }
 
-const ServiceCard = ({ service, index }: { service: Service; index: number }) => {
-  const Icon = iconMap[service.id] || Code
-
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5, delay: index * 0.1 }}
-      viewport={{ once: true }}
-      className="h-full"
-    >
-      <Card className="h-full flex flex-col hover:border-teal/50 transition-colors duration-300">
-        <CardHeader>
-          <div className="flex items-start space-x-4 mb-4">
-            <div className="w-12 h-12 bg-teal/10 rounded-xl flex items-center justify-center text-teal-ink flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
-              <Icon className="w-6 h-6" />
-        </div>
-            <div className="flex-1">
-              <CardTitle className="text-xl md:text-xl font-bold text-charcoal">
-            {service.title}
-              </CardTitle>
-        </div>
-      </div>
-        </CardHeader>
-
-        <CardContent className="flex-1">
-          <p className="text-slate-600 text-sm leading-relaxed mb-6">
-        {service.description}
-      </p>
-
-          <div className="space-y-2">
-        {service.features.map((feature, idx) => (
-          <div key={idx} className="flex items-center space-x-2">
-                <CheckCircle className="w-4 h-4 text-teal-ink flex-shrink-0" />
-                <span className="text-sm text-slate-700">
-              {feature}
-            </span>
-          </div>
-        ))}
-      </div>
-        </CardContent>
-      </Card>
-    </motion.div>
-  )
-}
-
 const Services = () => {
   const softwareServices = getSoftwareServices()
 
   return (
-    <section id="services" className="pt-32 pb-20 bg-white">
-      <div className="container mx-auto px-6">
-        {/* Header */}
-        <FadeIn>
-          <div className="text-center mb-16">
-            <SlideUp>
-              <h1 className="text-4xl md:text-5xl font-bold text-charcoal mb-6">
-                <span className="text-teal-ink">Services</span>
-              </h1>
-            </SlideUp>
-            <SlideUp delay={0.2}>
-              <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-                Software development for websites, apps, APIs, and fixes.
-                Ask for pricing based on your project.
-              </p>
-            </SlideUp>
+    <>
+      <section id="services" className="on-night flex min-h-[56svh] items-center py-16">
+        <div className="container grid items-start gap-x-(--gap-columns) gap-y-10 lg:grid-cols-12">
+          <h1 className="lg:col-span-7">Services</h1>
+          <div className="lg:col-span-5">
+            <p className="lead text-ink-2">
+              Software development for websites, apps, APIs, and fixes.
+              Ask for pricing based on your project.
+            </p>
+            <Button asChild size="lg" variant="primary" className="mt-8">
+              <Link href="/contact">Get Your Quote</Link>
+            </Button>
           </div>
-        </FadeIn>
+        </div>
+      </section>
 
-        {/* Software Development Services */}
-        <StaggeredFadeIn delay={0.3}>
-          <div className="mb-16">
-            <div className="flex items-center space-x-3 mb-8">
-              <div className="w-10 h-10 bg-teal/10 rounded-xl flex items-center justify-center">
-                <Code className="w-5 h-5 text-teal-ink" />
-              </div>
-              <h2 className="text-2xl md:text-3xl font-bold text-charcoal">
-                Software Development
-              </h2>
-            </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {softwareServices.map((service, index) => (
-                <ServiceCard key={service.id} service={service} index={index} />
-              ))}
-            </div>
-          </div>
-        </StaggeredFadeIn>
+      <section className="py-(--section-gap-s)">
+        <div className="container">
+          <h2>Software Development</h2>
+          <div className="mt-16 border-b border-rule">
+            {softwareServices.map((service) => {
+              const Icon = iconMap[service.id] || Code
 
-        {/* Get Your Quote Button */}
-        <FadeIn delay={0.4}>
-          <div className="text-center mb-16">
-            <SlideUp delay={0.5}>
-              <Button 
-                asChild
-                size="lg" 
-                variant="primary"
-                className="px-8"
-              >
-                <Link href="/contact" className="inline-flex items-center">
-                  <span>Get Your Quote</span>
-                  <ArrowRight className="w-5 h-5 ml-2" />
-                </Link>
-              </Button>
-            </SlideUp>
-          </div>
-        </FadeIn>
-
-        {/* Pricing Note */}
-        <FadeIn delay={0.6}>
-          <Card className="border-l-4 border-l-teal p-8 text-center bg-slate-50/50">
-            <SlideUp delay={0.7}>
-              <h3 className="text-2xl font-bold text-charcoal mb-4">
-                Student pricing available
-              </h3>
-              <p className="text-slate-600 mb-8 max-w-2xl mx-auto">
-                I offer lower rates for students and educational projects.
-                Email me with what you need and I’ll send a quote.
-              </p>
-              <motion.div
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                tabIndex={-1} // whileTap would add a second tab stop around the link
-                className="inline-block"
-              >
-                <Button 
-                  asChild
-                  size="lg" 
-                  variant="primary"
-                  className="px-8"
+              return (
+                <div
+                  key={service.id}
+                  className="grid gap-x-(--gap-columns) gap-y-4 border-t border-rule py-10 lg:grid-cols-12"
                 >
-                  <Link href="/contact" className="inline-flex items-center">
-                <span>Get Your Quote</span>
-                <ArrowRight className="w-5 h-5 ml-2" />
-                  </Link>
-                </Button>
-              </motion.div>
-            </SlideUp>
-          </Card>
-        </FadeIn>
-      </div>
-    </section>
+                  <h3 className="flex gap-4 lg:col-span-5">
+                    <Icon className="mt-0.5 size-6 shrink-0 text-teal-ink" aria-hidden="true" />
+                    {service.title}
+                  </h3>
+                  <p className="text-ink lg:col-span-4">{service.description}</p>
+                  <ul className="text-sm text-ink-2 max-lg:flex max-lg:flex-wrap max-lg:gap-x-5 lg:col-span-3 lg:space-y-1">
+                    {service.features.map((feature) => (
+                      <li key={feature}>{feature}</li>
+                    ))}
+                  </ul>
+                </div>
+              )
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="on-teal py-(--section-gap-s)">
+        <div className="container grid items-start gap-x-(--gap-columns) gap-y-10 lg:grid-cols-12">
+          <h2 className="lg:col-span-6">Student pricing available</h2>
+          <div className="lg:col-span-6">
+            <p className="lead">
+              I offer lower rates for students and educational projects.
+              Email me with what you need and I’ll send a quote.
+            </p>
+            <Button asChild size="lg" variant="primary" className="mt-8">
+              <Link href="/contact">Get Your Quote</Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+    </>
   )
 }
 
