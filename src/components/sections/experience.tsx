@@ -54,8 +54,8 @@ export function ExperienceSection() {
                   <div className="absolute -left-1 top-0 bottom-0 w-1 bg-teal rounded-l-lg lg:hidden" />
                 )}
                 <CardHeader>
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="flex-1">
+                  <div className="flex w-full min-w-0 items-start justify-between gap-3">
+                    <div className="flex-1 min-w-0">
                       <CardTitle className={cn(index === 0 && "text-teal-ink")}>
                         {item.role}
                       </CardTitle>
@@ -99,8 +99,8 @@ export function ExperienceSection() {
               return (
               <Card key={item.id}>
                 <CardHeader>
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="flex-1">
+                  <div className="flex w-full min-w-0 items-start justify-between gap-3">
+                    <div className="flex-1 min-w-0">
                       <CardTitle>{item.role}</CardTitle>
                       <p className="text-sm text-slate-600 mt-1">
                         {item.company}

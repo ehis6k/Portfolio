@@ -54,7 +54,7 @@ export function ProjectCard({ project, className, onClick }: ProjectCardProps) {
 
         {/* Header with Title and Status */}
         <CardHeader>
-          <div className="flex items-start justify-between gap-2">
+          <div className="flex w-full min-w-0 items-start justify-between gap-2">
             <div className="flex-1 min-w-0">
               <CardTitle className="group-hover:text-primary transition-colors">{project.name}</CardTitle>
               <p className="text-xs text-muted-foreground mt-1">{project.role}</p>
