@@ -23,11 +23,11 @@ export function Navbar() {
   const router = useRouter();
 
   const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
     setIsMobileMenuOpen(false);
+    // Scroll after the open menu has left the layout, or the target lands a menu-height too far.
+    requestAnimationFrame(() => {
+      document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   };
 
   const handleNavigation = (section: { href: string; sectionId: string | null; isPage: boolean; label: string }) => {
