@@ -1,0 +1,33 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Portfolio Grid",
+  "theme": "brand",
+  "axes": "light/slab-serif/chromatic-teal",
+  "hero": "Stage",
+  "nav": "night slab, three-part",
+  "footer": "mast",
+  "imagery": "the owner photographs, natural",
+  "photos": [],
+  "entry": "still",
+  "fingerprint": "left head / split and grid / hairlines and bands / 3px outline buttons / photographs / no reveal",
+  "sections": [
+   "Stage hero",
+   "Rows with disclosure",
+   "Rows",
+   "Showcase",
+   "Grid",
+   "Band"
+  ],
+  "signature": "the portrait cut flush to the night ground, off the right edge",
+  "waived": [
+   "44c",
+   "79",
+   "81"
+  ],
+  "prompt": "personal portfolio of a software engineer, for recruiters and clients",
+  "date": "2027-01-02"
+ }
+]

@@ -1,11 +1,13 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { profile } from "@/data/profile";
+import logo from "@/assets/img/Logo_Gabriel.png";
 
 const sections = [
   { href: "#experience", label: "Experience", sectionId: "experience", isPage: false },
@@ -21,11 +23,11 @@ export function Navbar() {
   const router = useRouter();
 
   const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
     setIsMobileMenuOpen(false);
+    // Scroll after the open menu has left the layout, or the target lands a menu-height too far.
+    requestAnimationFrame(() => {
+      document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   };
 
   const handleNavigation = (section: { href: string; sectionId: string | null; isPage: boolean; label: string }) => {
@@ -75,81 +77,89 @@ export function Navbar() {
     }
   }, [isMobileMenuOpen]);
 
+  const linkClass =
+    "flex h-11 cursor-pointer items-center px-1 text-ink-2 transition-colors duration-200 hover:text-ink active:text-accent";
+  const menuItemClass =
+    "flex h-12 w-full cursor-pointer items-center border-b border-rule text-left text-lg text-ink active:text-accent";
+
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur-sm">
+    <header className="on-night sticky top-0 z-(--z-sticky-nav)">
       <nav
-        className="container flex h-14 items-center justify-between"
+        className="container flex h-18 items-center justify-between gap-6"
         aria-label="Main navigation"
       >
-        {/* Branding */}
         <Link
           href="/"
-          className="flex flex-col text-sm font-semibold tracking-tight text-charcoal hover:text-teal-ink transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded"
+          className="flex items-center gap-3 lg:flex-1"
           aria-label="Gabriel Uwaila - Back to home"
         >
-          <span>{profile.name}</span>
-          <span className="text-xs font-normal text-slate-600">
-            {profile.role}
+          <Image
+            src={logo}
+            alt=""
+            sizes="44px"
+            className="-ml-1.5 size-11 invert"
+          />
+          <span className="leading-tight">
+            <span className="block font-display text-lg text-ink">{profile.name}</span>
+            <span className="block text-sm text-muted">{profile.role}</span>
           </span>
         </Link>
 
-        {/* Desktop Navigation */}
-        <div className="hidden items-center gap-6 text-sm text-slate-700 md:flex">
+        <div className="hidden items-center gap-8 md:flex">
           {sections.map((section) => (
             section.isPage ? (
-              <Link
-                key={section.href}
-                href={section.href}
-                className="hover:text-charcoal transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded px-1"
-              >
+              <Link key={section.href} href={section.href} className={linkClass}>
                 {section.label}
               </Link>
             ) : (
               <button
                 key={section.href}
+                type="button"
                 onClick={(e) => {
                   e.preventDefault();
                   handleNavigation(section);
                 }}
-                className="hover:text-charcoal transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded px-1"
+                className={linkClass}
               >
                 {section.label}
               </button>
             )
           ))}
-          <Button asChild size="sm" variant="primary">
+        </div>
+
+        <div className="hidden justify-end md:flex lg:flex-1">
+          <Button asChild size="sm" variant="outline">
             <Link href={profile.links.resume} target="_blank" rel="noopener noreferrer">
               View Resume
             </Link>
           </Button>
         </div>
 
-        {/* Mobile Menu Toggle */}
         <button
           ref={menuButtonRef}
-          className="md:hidden p-2 rounded-md text-slate-700 hover:bg-slate-100 hover:text-charcoal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2"
+          type="button"
+          className="-mr-2.5 flex size-11 cursor-pointer items-center justify-center rounded-card text-ink hover:bg-paper-2 active:text-accent md:hidden"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label="Toggle menu"
           aria-expanded={isMobileMenuOpen}
           aria-controls="mobile-menu"
         >
           {isMobileMenuOpen ? (
-            <X className="h-5 w-5" aria-hidden="true" />
+            <X className="size-6" aria-hidden="true" />
           ) : (
-            <Menu className="h-5 w-5" aria-hidden="true" />
+            <Menu className="size-6" aria-hidden="true" />
           )}
         </button>
       </nav>
 
-      {/* Mobile Menu */}
       {isMobileMenuOpen && (
         <div
           id="mobile-menu"
-          className="md:hidden border-t border-border bg-white"
+          className="border-t border-rule md:hidden"
           role="menu"
           aria-label="Mobile navigation menu"
         >
-          <div className="container py-4 space-y-2">
+          <div className="container pb-6">
             {sections.map((section) => (
               section.isPage ? (
                 <Link
@@ -157,41 +167,38 @@ export function Navbar() {
                   href={section.href}
                   role="menuitem"
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-charcoal rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2"
+                  className={menuItemClass}
                 >
                   {section.label}
                 </Link>
               ) : (
                 <button
                   key={section.href}
+                  type="button"
                   role="menuitem"
                   onClick={(e) => {
                     e.preventDefault();
                     handleNavigation(section);
                   }}
-                  className="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-charcoal rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2"
+                  className={menuItemClass}
                 >
                   {section.label}
                 </button>
               )
             ))}
-            <div className="pt-2 px-4">
-              <Button
-                asChild
-                size="sm"
-                variant="primary"
-                className="w-full"
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                <Link href={profile.links.resume} target="_blank" rel="noopener noreferrer">
-                  View Resume
-                </Link>
-              </Button>
-            </div>
+            <Button
+              asChild
+              variant="outline"
+              className="mt-6 w-full"
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              <Link href={profile.links.resume} target="_blank" rel="noopener noreferrer">
+                View Resume
+              </Link>
+            </Button>
           </div>
         </div>
       )}
     </header>
   );
 }
-

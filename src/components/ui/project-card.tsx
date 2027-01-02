@@ -1,9 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { motion, useReducedMotion } from "framer-motion";
-import { Card, CardHeader, CardTitle, CardContent, CardFooter } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ExternalLink, Github, Maximize2 } from "lucide-react";
 import type { Project } from "@/data/types";
@@ -16,139 +13,92 @@ interface ProjectCardProps {
 }
 
 export function ProjectCard({ project, className, onClick }: ProjectCardProps) {
-  const shouldReduceMotion = useReducedMotion();
   const statusLabel =
     project.status === "completed" ? "Completed" : "In Progress";
 
-  const MotionWrapper = shouldReduceMotion ? "div" : motion.div;
-
   return (
-    <MotionWrapper
-      {...(shouldReduceMotion
-        ? {}
-        : {
-            whileHover: { y: -3 },
-            transition: { type: "spring", stiffness: 260, damping: 20 },
-          })}
-      className={cn("h-full group cursor-pointer", className)}
+    <article
+      className={cn("group flex cursor-pointer flex-col", className)}
       onClick={onClick}
     >
-      <Card className="h-full flex flex-col transition-colors hover:border-primary/50 hover:translate-y-0">
-        {/* Image Thumbnail */}
-        <div className="relative mb-3 h-40 w-full overflow-hidden rounded-md border border-border/80 bg-muted flex-shrink-0">
-          <Image
-            src={project.image}
-            alt={project.imageAlt}
-            fill
-            sizes="(min-width: 1024px) 320px, (min-width: 768px) 50vw, 100vw"
-            className="object-cover"
-          />
-          
-          {/* Clickability Overlay */}
-          <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
-            <div className="bg-charcoal/90 text-offwhite p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-lg backdrop-blur-sm">
-              <Maximize2 className="w-5 h-5" />
-            </div>
-          </div>
-        </div>
+      <div
+        data-slot={project.slug}
+        data-alt={project.imageAlt}
+        className="mb-5 aspect-[4/3] rounded-card"
+      >
+        <Image
+          src={project.image}
+          alt={project.imageAlt}
+          fill
+          sizes="(min-width: 64rem) 640px, (min-width: 48rem) 50vw, 100vw"
+          className="object-cover"
+        />
+      </div>
 
-        {/* Header with Title and Status */}
-        <CardHeader>
-          <div className="flex w-full min-w-0 items-start justify-between gap-2">
-            <div className="flex-1 min-w-0">
-              <CardTitle className="group-hover:text-primary transition-colors">{project.name}</CardTitle>
-              <p className="text-xs text-muted-foreground mt-1">{project.role}</p>
-              {project.affiliation && (
-                <Badge
-                  variant="outline"
-                  className="mt-2 text-[10px] font-medium tracking-wide"
-                  title={project.affiliation}
-                >
-                  University project · KdG
-                </Badge>
-              )}
-            </div>
-            <Badge
-              variant={
-                project.status === "completed"
-                  ? "status-completed"
-                  : "status-in-progress"
-              }
-              showDot={project.status === "in-progress"}
-              className="shrink-0 whitespace-nowrap"
+      <div className="flex items-start justify-between gap-4">
+        <h3 className="decoration-1 underline-offset-4 group-hover:underline">{project.name}</h3>
+        {/* The click bubbles to the card, so keyboard users open it here */}
+        <button
+          type="button"
+          aria-haspopup="dialog"
+          aria-label={`Open ${project.name}`}
+          className="-mt-2 -mr-3 flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-card text-muted group-hover:text-ink active:bg-paper-3"
+        >
+          <Maximize2 className="size-5" aria-hidden="true" />
+        </button>
+      </div>
+      <p className="mt-2 text-ink-2">{project.role}</p>
+      <p className="text-sm text-muted" title={project.affiliation}>
+        {statusLabel}
+        {project.affiliation && ", University project · KdG"}
+      </p>
+
+      <p className="mt-4 max-w-[60ch] text-ink-2">{project.summary}</p>
+      <p className="mt-3 text-sm text-muted">
+        {project.stack.slice(0, 4).join(", ")}
+        {project.stack.length > 4 && `, +${project.stack.length - 4} more`}
+      </p>
+
+      {(project.links.demo || project.links.github) && (
+        <div className="mt-auto flex flex-wrap gap-3 pt-5">
+          {project.links.demo && (
+            <Button
+              asChild
+              variant="outline"
+              size="sm"
+              onClick={(e) => e.stopPropagation()}
             >
-              {statusLabel}
-            </Badge>
-          </div>
-        </CardHeader>
-
-        {/* Content with Summary and Stack */}
-        <CardContent className="flex-1">
-          <p className="mb-3 text-sm text-muted-foreground leading-relaxed">
-            {project.summary}
-          </p>
-          <div className="flex flex-wrap gap-1.5">
-            {project.stack.slice(0, 4).map((tech) => (
-              <Badge key={tech} variant="outline" className="text-xs">
-                {tech}
-              </Badge>
-            ))}
-            {project.stack.length > 4 && (
-              <Badge variant="outline" className="text-xs">
-                +{project.stack.length - 4} more
-              </Badge>
-            )}
-          </div>
-        </CardContent>
-
-        {/* Footer with Links */}
-        {(project.links.demo || project.links.github) && (
-          <CardFooter>
-            <div className="flex flex-wrap gap-2 w-full">
-              {project.links.demo && (
-                <Button
-                  asChild
-                  variant="outline"
-                  size="sm"
-                  className="flex-1 min-w-[120px] relative z-10"
-                  onClick={(e) => e.stopPropagation()}
-                >
-                  <a
-                    href={project.links.demo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5"
-                    aria-label={`View live demo of ${project.name}`}
-                  >
-                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                    Live Demo
-                  </a>
-                </Button>
-              )}
-              {project.links.github && (
-                <Button
-                  asChild
-                  variant="outline"
-                  size="sm"
-                  className="flex-1 min-w-[120px] relative z-10"
-                  onClick={(e) => e.stopPropagation()}
-                >
-                  <a
-                    href={project.links.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5"
-                    aria-label={`View ${project.name} on GitHub`}
-                  >
-                    <Github className="w-3.5 h-3.5" aria-hidden="true" />
-                    GitHub
-                  </a>
-                </Button>
-              )}
-            </div>
-          </CardFooter>
-        )}
-      </Card>
-    </MotionWrapper>
+              <a
+                href={project.links.demo}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`View live demo of ${project.name}`}
+              >
+                <ExternalLink aria-hidden="true" />
+                Live Demo
+              </a>
+            </Button>
+          )}
+          {project.links.github && (
+            <Button
+              asChild
+              variant="outline"
+              size="sm"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <a
+                href={project.links.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`View ${project.name} on GitHub`}
+              >
+                <Github aria-hidden="true" />
+                GitHub
+              </a>
+            </Button>
+          )}
+        </div>
+      )}
+    </article>
   );
 }

@@ -3,7 +3,6 @@
 import { useState, useEffect } from 'react'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { motion } from 'framer-motion'
 import { Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react'
 
 import {
@@ -214,29 +213,20 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
   }
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5 }}
-      className={`bg-white/[0.05] border border-white/10 rounded-xl p-8 md:p-10 ${className}`}
-    >
+    <div className={className}>
       {!hideHeader && (
         <div className="mb-8">
-          <h3 
-            className="text-2xl md:text-3xl font-bold mb-2 text-offwhite"
-          >
+          <h3>
             Send a message
           </h3>
-          <p 
-            className="text-base leading-relaxed text-slate-300"
-          >
+          <p className="mt-3 text-ink-2">
             Fill out the form and I’ll reply with a quote and next steps.
           </p>
         </div>
       )}
 
       <Form {...form}>
-        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
+        <form onSubmit={form.handleSubmit(onSubmit)} className="grid gap-x-(--gap-columns) gap-y-6 sm:grid-cols-2">
           {/* Honeypot Field - Hidden from users but visible to bots */}
           <div style={{ position: 'absolute', left: '-9999px', opacity: 0, pointerEvents: 'none' }}>
             <input
@@ -253,20 +243,17 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             control={form.control}
             name="name"
             render={({ field }) => (
-              <FormItem className="space-y-2">
-                <FormLabel 
-                  className="text-sm font-semibold block text-offwhite"
-                >
-                  Name <span className="text-xs font-normal text-slate-400">(required)</span>
+              <FormItem>
+                <FormLabel>
+                  Name <span className="text-sm font-normal text-muted">(required)</span>
                 </FormLabel>
                 <FormControl>
                   <Input
                     placeholder="Enter your full name"
-                    className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-teal focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-white/50 text-offwhite"
                     {...field}
                   />
                 </FormControl>
-                <FormMessage className="text-red-400 text-xs" />
+                <FormMessage />
               </FormItem>
             )}
           />
@@ -276,21 +263,18 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             control={form.control}
             name="email"
             render={({ field }) => (
-              <FormItem className="space-y-2">
-                <FormLabel 
-                  className="text-sm font-semibold block text-offwhite"
-                >
-                  Email <span className="text-xs font-normal text-slate-400">(required)</span>
+              <FormItem>
+                <FormLabel>
+                  Email <span className="text-sm font-normal text-muted">(required)</span>
                 </FormLabel>
                 <FormControl>
                   <Input
                     type="email"
                     placeholder="your.email@example.com"
-                    className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-teal focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-white/50 text-offwhite"
                     {...field}
                   />
                 </FormControl>
-                <FormMessage className="text-red-400 text-xs" />
+                <FormMessage />
               </FormItem>
             )}
           />
@@ -300,31 +284,28 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             control={form.control}
             name="service"
             render={({ field }) => (
-              <FormItem className="space-y-2">
-                <FormLabel 
-                  className="text-sm font-semibold block text-offwhite"
-                >
-                  Service Interest <span className="text-xs font-normal text-slate-400">(required)</span>
+              <FormItem className="sm:col-span-2">
+                <FormLabel>
+                  Service Interest <span className="text-sm font-normal text-muted">(required)</span>
                 </FormLabel>
                 <Select onValueChange={field.onChange} defaultValue={field.value}>
                   <FormControl>
-                    <SelectTrigger className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-teal focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 text-offwhite">
+                    <SelectTrigger className="w-full">
                       <SelectValue placeholder="Select a service" />
                     </SelectTrigger>
                   </FormControl>
-                  <SelectContent className="bg-charcoal border border-white/40">
+                  <SelectContent className="on-night">
                     {serviceOptions.map((option) => (
                       <SelectItem
                         key={option.value}
                         value={option.value}
-                        className="text-offwhite hover:bg-white/10 focus:bg-white/10"
                       >
                         {option.label}
                       </SelectItem>
                     ))}
                   </SelectContent>
                 </Select>
-                <FormMessage className="text-red-400 text-xs" />
+                <FormMessage />
               </FormItem>
             )}
           />
@@ -334,93 +315,75 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             control={form.control}
             name="message"
             render={({ field }) => (
-              <FormItem className="space-y-2">
-                <FormLabel 
-                  className="text-sm font-semibold block text-offwhite"
-                >
-                  Message <span className="text-xs font-normal text-slate-400">(required)</span>
+              <FormItem className="sm:col-span-2">
+                <FormLabel>
+                  Message <span className="text-sm font-normal text-muted">(required)</span>
                 </FormLabel>
                 <FormControl>
                   <Textarea
                     placeholder="Tell me about your project, timeline, and any specific requirements…"
-                    className="min-h-[120px] bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-teal focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 resize-none placeholder:text-white/50 text-offwhite"
+                    className="min-h-44 resize-none"
                     {...field}
                   />
                 </FormControl>
-                <FormMessage className="text-red-400 text-xs" />
+                <FormMessage />
               </FormItem>
             )}
           />
 
           {/* Submit Button */}
-          <motion.div
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
-            tabIndex={-1} // whileTap would add a second tab stop around the button
-            className="pt-4"
-          >
-            <Button
-              type="submit"
-              disabled={isSubmitting}
-              className="w-full bg-teal text-charcoal hover:bg-teal-light font-semibold py-3 px-6 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal"
-            >
-              {isSubmitting ? (
-                <>
-                  <Loader2 className="w-5 h-5 mr-2 animate-spin" />
-                  Sending Message…
-                </>
-              ) : (
-                <>
-                  <Send className="w-5 h-5 mr-2" />
-                  Send Message
-                </>
-              )}
-            </Button>
-          </motion.div>
+          <Button type="submit" size="lg" disabled={isSubmitting} className="sm:col-span-2">
+            {isSubmitting ? (
+              <>
+                <Loader2 className="keep-motion animate-spin" aria-hidden="true" />
+                Sending Message…
+              </>
+            ) : (
+              <>
+                <Send aria-hidden="true" />
+                Send Message
+              </>
+            )}
+          </Button>
 
           {/* Status Messages */}
           {submitStatus === 'success' && (
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="flex items-center space-x-2 text-green-400 bg-green-400/10 border border-green-400/20 rounded-lg p-3"
+            <div
+              role="status"
+              className="flex items-center gap-3 rounded-card bg-paper-2 p-4 text-ink sm:col-span-2"
             >
-              <CheckCircle className="w-5 h-5" />
+              <CheckCircle className="size-5 shrink-0 text-accent" aria-hidden="true" />
               <span>Message sent. I’ll get back to you soon.</span>
-            </motion.div>
+            </div>
           )}
 
           {submitStatus === 'error' && (
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="flex items-center space-x-2 text-red-400 bg-red-400/10 border border-red-400/20 rounded-lg p-3"
+            <div
+              role="status"
+              className="flex items-center gap-3 rounded-card bg-paper-2 p-4 text-error sm:col-span-2"
             >
-              <AlertCircle className="w-5 h-5" />
+              <AlertCircle className="size-5 shrink-0" aria-hidden="true" />
               <span>
                 {rateLimitMessage || 'Failed to send message. Please try again or contact me directly.'}
               </span>
-            </motion.div>
+            </div>
           )}
         </form>
       </Form>
 
       {/* Additional Contact Info */}
-      <div className="mt-8 pt-6 border-t border-white/10">
-        <p 
-          className="text-sm text-center text-slate-300"
-        >
+      <div className="mt-6">
+        <p className="text-sm text-ink-2">
           Prefer to email directly? Contact me at{' '}
           <a
             href="mailto:gabrieluwaila@gmail.com"
-            className="text-teal hover:text-teal-light transition-colors underline underline-offset-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal"
+            className="text-ink underline hover:decoration-2 active:text-accent"
           >
             gabrieluwaila@gmail.com
           </a>
         </p>
       </div>
-
-    </motion.div>
+    </div>
   )
 }
 

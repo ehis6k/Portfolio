@@ -1,355 +1,41 @@
+/* Hallmark · shape: Portfolio Grid after a résumé · genre: editorial · theme: brand · redesign: full
+ * paper: oklch(97% 0.008 172) · accent: oklch(77.5% 0.151 172) · display: Solway · body: Hanken Grotesk · hero: Stage (/), Banner (/services), Counter (/contact) · nav: night slab, three-part, four real destinations · footer: mast with the now, next and learning lines · signature: the portrait cut flush to the night ground, off the right edge
+ * axes: light/slab-serif/chromatic-teal · posture: Committed, teal field on one closing band · job: hire · draw: 99ec38 · imagery: the owner's photographs · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V3 · weakest: V, a portrait beside text is the common hero; the portrait bleeds off the edge instead of sitting in a frame */
+/* Hallmark · hero-review: fix · 3 findings · 3 resolved · finish-review: subagent · 7 findings · 6 resolved 1 unresolved (the chevron keeps its old target, #projects) */
+/* Hallmark · waive 44c · /services is a Banner, so its list starts on the first screen; /contact is a Counter, where the form is the visual · this script reads one posture for three routes */
+/* Hallmark · waive 79 · /services is a Banner: the space under its hero is the services list, not an empty band · the hero ends at 576px on purpose */
+/* Hallmark · waive 81 · data-slot here is the shadcn name on form controls, form-item and form-control · these are fields in the Get a quote form, a section with no project picture to show */
+/* Hallmark · dismissed 77 · /contact is one form and the footer, all the content the page has */
+/* Hallmark · dismissed F18 · data-slot="form-label" is a shadcn label, not a picture slot; project pictures are replaced in data/projects.ts */
 @import "tailwindcss";
+@import "./tokens.css";
+@import "./base.css" layer(base);
 
-/* Global smooth scrolling */
-html {
-  scroll-behavior: smooth;
-}
-
-html,
-body {
-  overflow-x: clip;
-}
-
-/* Scroll margin for sticky navbar - ensures focused content isn't obscured */
-section[id] {
-  scroll-margin-top: 5rem; /* 80px - accounts for navbar (h-14 = 56px) + safe padding */
-}
-
-/* Respect reduced motion preference for scroll behavior */
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  
-  section[id] {
-    scroll-margin-top: 4rem; /* Slightly less offset when motion is reduced */
-  }
-}
-
-/* Layered so that Tailwind utilities on a component win over these defaults */
 @layer base {
-  /* Default body styling */
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
-    min-height: 100vh;
-    background-color: var(--bg);
-    color: var(--fg);
-    font-family: var(--font-sans);
-    font-feature-settings: "liga" 1, "calt" 1;
-    -webkit-font-smoothing: antialiased;
-    line-height: 1.6;
+    min-height: 100svh;
   }
 
-  /* Base typography styles */
-  h1, h2, h3, h4, h5, h6 {
-    color: var(--heading);
-    font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -0.02em; /* Tight tracking as per PRD */
-  }
-
-  h1, h2 {
-    font-weight: 700; /* 700 for main headlines */
-    text-wrap: balance;
-  }
-
-  h1 {
-    font-size: 2.25rem; /* 36px */
-    line-height: 1.1;
-  }
-
-  h2 {
-    font-size: 1.875rem; /* 30px */
-    line-height: 1.2;
-  }
-
-  h3 {
-    font-size: 1.5rem; /* 24px */
-    line-height: 1.3;
-  }
-
-  p {
-    margin-bottom: 1rem;
-    max-width: 65ch;
-    text-wrap: pretty;
-  }
-
-  /* Responsive typography */
-  @media (min-width: 768px) {
-    h1 {
-      font-size: 3rem; /* 48px */
-    }
-
-    h2 {
-      font-size: 2.25rem; /* 36px */
-    }
-
-    h3 {
-      font-size: 1.875rem; /* 30px */
-    }
-  }
-
-  @media (min-width: 1024px) {
-    h1 {
-      font-size: 3.75rem; /* 60px */
-    }
+  summary::-webkit-details-marker {
+    display: none;
   }
 }
 
-/* Custom animations */
-@keyframes pulse-dot {
-  0%, 100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.5;
-    transform: scale(0.95);
-  }
-}
-
-.animate-pulse-dot {
-  animation: pulse-dot 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-}
-
-/* HeroVisual entrance animation - slide in from right with fade */
-@keyframes slide-in-right {
-  from {
-    opacity: 0;
-    transform: translateX(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-.animate-slide-in-right {
-  animation: slide-in-right 0.4s ease-out 0.1s both;
-}
-
-/* Subtle bounce animation for scroll indicator */
-@keyframes subtle-bounce {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(8px);
-  }
-}
-
-.animate-subtle-bounce {
-  animation: subtle-bounce 2s ease-in-out infinite;
-}
-
-/* Infinite marquee animation for TechTicker - scrolls from right to left */
-/* With 4 sets of items, animate to -25% (exactly one set) for seamless infinite loop */
-@keyframes marquee {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-25%);
-  }
-}
-
-.animate-marquee {
-  animation: marquee 70s linear infinite;
-  will-change: transform;
-}
-
-.animate-marquee:hover {
-  animation-play-state: paused;
-}
-
-/* Reduced motion support for accessibility */
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-  
-  /* Disable pulsing animation for reduced motion */
-  .animate-pulse-dot {
-    animation: none;
-    opacity: 1;
-  }
-  
-  /* Disable entrance animations for reduced motion */
-  .animate-slide-in-right {
-    animation: none;
-    opacity: 1;
-    transform: none;
-  }
-  
-  /* Disable bounce animation for reduced motion */
-  .animate-subtle-bounce {
-    animation: none;
-    transform: none;
-  }
-  
-  /* Disable marquee animation for reduced motion */
-  .animate-marquee {
-    animation: none;
-    transform: none;
-  }
-}
-
-/* Layout utilities */
 @layer utilities {
-  /* Container with max-width and consistent padding */
+  /* Tailwind ships its own .container with breakpoint widths; this one wins */
   .container {
-    @apply mx-auto w-full max-w-5xl px-4 sm:px-6 lg:px-8;
-  }
-  
-  /* Section vertical padding */
-  .section {
-    @apply py-12 md:py-16;
-  }
-  
-  /* Prose container for readable text (65ch measure) */
-  .prose-container {
-    max-width: 65ch;
-  }
-  
-  /* Focus styles for better accessibility */
-  .focus-visible {
-    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2;
-  }
-
-  /* Glass effect for light theme - subtle background with backdrop blur */
-  .glass-effect {
-    @apply bg-white/80 backdrop-blur-xl border border-gray-200/50;
-  }
-
-  /* Section backgrounds for light theme */
-  .bg-section-dark {
-    @apply bg-gray-50;
-  }
-
-  .bg-section-light {
-    @apply bg-white;
-  }
-
-  /* Theme text colors using CSS variables */
-  .text-theme-primary {
-    color: var(--heading);
-  }
-
-  .text-theme-secondary {
-    color: var(--muted-foreground);
-  }
-
-  .text-theme-muted {
-    color: var(--muted-foreground);
-  }
-
-  /* Gradient card background for light theme */
-  .bg-gradient-card {
-    @apply bg-white border border-gray-200;
+    max-width: var(--container);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
   }
 }
 
-/* Selection colors */
-::selection {
-  background-color: var(--accent-soft);
-  color: var(--fg);
-}
-
-::-moz-selection {
-  background-color: var(--accent-soft);
-  color: var(--fg);
-}
-
-/* Tailwind CSS 4 theme configuration with PRD colors - Light Theme */
-@theme inline {
-  /* PRD Color Palette - Available as Tailwind utilities (bg-teal, text-charcoal, etc.) */
-  --color-teal: #00d4aa;
-  --color-teal-light: #26e0c4; /* Hover fill on teal buttons */
-  --color-teal-ink: #00755e; /* Teal for text, icons and focus rings on light surfaces */
-  --color-gold: #ffd700;
-  --color-charcoal: #1a1a1a;
-  --color-offwhite: #f8f9fa;
-  
-  /* Light Theme - Semantic Color Tokens */
-  /* No --color-base: it would make text-base set a colour too. */
-  /* Available as: bg-surface, text-accent-primary, text-accent-secondary, text-high, text-muted */
-  --color-surface: #ffffff;        /* Surface/Cards */
-  --color-accent-primary: #00d4aa;  /* Primary Accent (Teal) */
-  --color-accent-secondary: #ffd700; /* Secondary Accent (Gold) */
-  --color-text-high: #111827;       /* Text High */
-  --color-text-muted: #64748b;      /* Text Muted */
-  
-  /* Neutral grays */
-  --color-slate-50: #f8fafc;
-  --color-slate-100: #f1f5f9;
-  --color-slate-200: #e2e8f0;
-  --color-slate-300: #cbd5e1;
-  --color-slate-400: #94a3b8;
-  --color-slate-600: #475569;
-  --color-slate-700: #334155;
-  --color-slate-800: #1e293b;
-  --color-slate-900: #0f172a;
-  
-  /* Border color utility */
-  --color-border: #e2e8f0;
-  
-  /* Spacing scale (4/8px grid) */
-  --spacing-1: 0.25rem;  /* 4px */
-  --spacing-2: 0.5rem;   /* 8px */
-  --spacing-3: 0.75rem;  /* 12px */
-  --spacing-4: 1rem;     /* 16px */
-  --spacing-6: 1.5rem;   /* 24px */
-  --spacing-8: 2rem;     /* 32px */
-  --spacing-12: 3rem;    /* 48px */
-  
-  /* Border radius (subtle) */
-  --radius-md: 0.375rem;
-  --radius-lg: 0.5rem;
-  
-  /* Max width for prose (65ch) */
-  --max-width-prose: 65ch;
-  
-  /* Typography - Font Families */
-  /* next/font sets --font-sans and --font-mono on <body>; headings share the body face */
-  --font-heading: var(--font-sans);
-  
-  /* Typography - Font Weights */
-  /* Available as: font-semibold (600), font-bold (700) */
-  --font-weight-semibold: 600;
-  --font-weight-bold: 700;
-}
-
-/* CSS Variables for design tokens */
-:root {
-  /* Core colors */
-  --bg: #f8f9fa;
-  --fg: #111827;
-  --accent: #00d4aa;
-  --accent-soft: rgba(0, 212, 170, 0.08);
-  --border: #e2e8f0;
-  --muted: #f1f5f9;
-  --muted-foreground: #64748b;
-  
-  /* Semantic tokens */
-  --background: var(--bg);
-  --foreground: var(--fg);
-  --primary: var(--accent);
-  --primary-foreground: #ffffff;
-  --secondary: var(--muted);
-  --secondary-foreground: var(--fg);
-  --card: #ffffff;
-  --card-foreground: var(--fg);
-  --border-color: var(--border);
-  --ring: var(--accent);
-  
-  /* Heading color */
-  --heading: #1a1a1a;
-  
-  /* Featured/accent color (Gold) */
-  --featured: #ffd700;
-  --featured-foreground: #1a1a1a;
+/* One screen under the 72px nav */
+@utility min-h-screen-under-nav {
+  min-height: calc(100svh - 4.5rem);
 }

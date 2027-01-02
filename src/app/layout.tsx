@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Hanken_Grotesk, Solway } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
@@ -9,16 +9,17 @@ import { Footer } from "@/components/layout/Footer";
 import { profile } from "@/data/profile";
 import { projects } from "@/data/projects";
 
-const inter = Inter({
+const solway = Solway({
   subsets: ["latin"],
-  variable: "--font-sans",
-  display: "swap", // Optimize font loading - show fallback until font loads
+  weight: "500",
+  variable: "--font-solway",
+  display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const hanken = Hanken_Grotesk({
   subsets: ["latin"],
-  variable: "--font-mono",
-  display: "swap", // Optimize font loading - show fallback until font loads
+  variable: "--font-hanken",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -142,7 +143,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${solway.variable} ${hanken.variable}`}
+      suppressHydrationWarning
+    >
       <head>
         {/* JSON-LD structured data for Person */}
         <script
@@ -161,24 +166,18 @@ export default function RootLayout({
           />
         )}
       </head>
-      <body
-        className={`${inter.variable} ${jetbrainsMono.variable} min-h-screen font-sans antialiased`}
-        style={{
-          backgroundColor: 'var(--bg)',
-          color: 'var(--fg)',
-        }}
-      >
+      <body>
         <ThemeProvider>
           {/* Skip to content link for accessibility */}
           <a
             href="#main"
-            className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-teal focus:text-charcoal focus:rounded-md focus:font-medium focus:ring-2 focus:ring-offset-2 focus:ring-teal-ink"
+            className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-(--z-toast) focus:rounded-card focus:bg-accent focus:px-4 focus:py-2 focus:font-medium focus:text-accent-ink"
           >
             Skip to content
           </a>
 
           <Navbar />
-          <main id="main" className="min-h-screen">
+          <main id="main">
             {children}
           </main>
           <Footer />

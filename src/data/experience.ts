@@ -55,7 +55,7 @@ export const experience: ExperienceItem[] = [
     highlights: [
       "Built AI Shark for the Fujifilm Global AI Challenge: internal phishing simulation platform targeting 10 departments; used Fujifilm's internal LLM to generate personalised phishing emails with configurable difficulty, open/click tracking, and admin analytics dashboard. Stack: React, TypeScript, ASP.NET Core 10, Entity Framework Core, SQL Server.",
       "Developed Asset Management System (AMS) tracking 500+ IT assets with serial numbers, borrowing/returning workflows, and AD-backed role-based access control. Stack: .NET 9, Blazor Server, SQL Server, Dapper.",
-      "Maintained a mission-critical C# Blazor app for the Infrastructure Team, resolving 15 bugs and shipping new features; created PowerShell automation scripts for Cisco switch upgrades across 30 devices.",
+      "Maintained a C# Blazor app for the Infrastructure Team, resolving 15 bugs and shipping new features; created PowerShell automation scripts for Cisco switch upgrades across 30 devices.",
     ],
   },
   {
@@ -70,7 +70,7 @@ export const experience: ExperienceItem[] = [
       "Graduated Cum Laude, June 2026.",
       "Coursework in software development, databases, IT infrastructure, data science, machine learning, and cloud technologies.",
       "Practical experience across full-stack engineering, business collaboration, and problem-solving through project-based modules and international study.",
-      "Activities: Tutoring — Programming Fundamentals.",
+      "Activities: Tutoring: Programming Fundamentals.",
     ],
   },
 ];

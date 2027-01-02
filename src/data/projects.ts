@@ -60,7 +60,7 @@ export const projects: Project[] = [
     status: "completed",
     tags: ["AI", "RAG", "On-prem", "Qdrant"],
     stack: ["Ollama", "Qwen3", "Qdrant", "RAG", "Ubuntu", "IIS"],
-    image: "/assets/img/fujifilm/dev_work2.jpeg",
+    image: "/assets/img/fujifilm/dev_work3.jpeg",
     imageAlt:
       "Development workstation used while building Fujifilm on-premises AI assistant",
     gallery: [

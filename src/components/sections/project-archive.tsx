@@ -15,21 +15,27 @@ export function ProjectArchiveSection() {
     return null;
   }
 
+  // Two large, then rows of three.
+
   return (
-    <section aria-labelledby="more-projects-heading" className="section bg-white">
+    <section
+      aria-labelledby="more-projects-heading"
+      className="pt-(--section-gap-l) pb-(--section-gap)"
+    >
       <div className="container">
-        <div className="mb-8">
-          <H2 id="more-projects-heading" className="mb-4">More Projects</H2>
-          <Lead className="max-w-prose">
+        <div className="grid items-end gap-x-(--gap-columns) gap-y-6 lg:grid-cols-12">
+          <H2 id="more-projects-heading" className="lg:col-span-7">More Projects</H2>
+          <Lead className="lg:col-span-5">
             Backend APIs, frontends, ML, and cloud work beyond the featured case study.
           </Lead>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {secondary.map((project) => (
-            <ProjectCard 
-              key={project.id} 
-              project={project} 
+        <div className="mt-16 grid gap-x-(--gap-columns) gap-y-16 lg:grid-cols-6">
+          {secondary.map((project, index) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              className={index < 2 ? "lg:col-span-3" : "lg:col-span-2"}
               onClick={() => setSelectedProject(project)}
             />
           ))}
