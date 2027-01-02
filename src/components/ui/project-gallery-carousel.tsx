@@ -117,7 +117,7 @@ export function ProjectGalleryCarousel({
           <>
             <div className="absolute left-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
               <Button
-                variant="secondary"
+                variant="outline"
                 size="icon"
                 className="h-8 w-8 rounded-full bg-white/90 backdrop-blur-sm shadow-md text-slate-700 hover:bg-white hover:text-slate-900"
                 onClick={(e) => {
@@ -131,7 +131,7 @@ export function ProjectGalleryCarousel({
             </div>
             <div className="absolute right-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
               <Button
-                variant="secondary"
+                variant="outline"
                 size="icon"
                 className="h-8 w-8 rounded-full bg-white/90 backdrop-blur-sm shadow-md text-slate-700 hover:bg-white hover:text-slate-900"
                 onClick={(e) => {

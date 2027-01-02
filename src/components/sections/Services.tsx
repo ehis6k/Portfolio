@@ -34,7 +34,7 @@ const ServiceCard = ({ service, index }: { service: Service; index: number }) =>
               <Icon className="w-6 h-6" />
         </div>
             <div className="flex-1">
-              <CardTitle className="text-xl font-bold text-charcoal">
+              <CardTitle className="text-xl md:text-xl font-bold text-charcoal">
             {service.title}
               </CardTitle>
         </div>

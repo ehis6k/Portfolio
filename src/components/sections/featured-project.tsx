@@ -30,7 +30,7 @@ export function FeaturedProjectSection() {
           <div className="space-y-6">
             {/* Problem */}
             <div>
-              <H3 className="text-base font-semibold text-charcoal mb-2">
+              <H3 className="text-base md:text-base font-semibold text-charcoal mb-2">
                 Problem
               </H3>
               <p className="text-sm text-slate-700 leading-relaxed">
@@ -40,7 +40,7 @@ export function FeaturedProjectSection() {
 
             {/* Constraints */}
             <div>
-              <H3 className="text-base font-semibold text-charcoal mb-2">
+              <H3 className="text-base md:text-base font-semibold text-charcoal mb-2">
                 Constraints
               </H3>
               <ul className="list-disc space-y-2 pl-5 text-sm text-slate-700">
@@ -54,7 +54,7 @@ export function FeaturedProjectSection() {
 
             {/* Stack & Architecture */}
             <div>
-              <H3 className="text-base font-semibold text-charcoal mb-2">
+              <H3 className="text-base md:text-base font-semibold text-charcoal mb-2">
                 Stack & Architecture
               </H3>
               <p className="text-sm text-slate-700 leading-relaxed mb-3">
@@ -71,7 +71,7 @@ export function FeaturedProjectSection() {
 
             {/* Results */}
             <div>
-              <H3 className="text-base font-semibold text-charcoal mb-2">
+              <H3 className="text-base md:text-base font-semibold text-charcoal mb-2">
                 Results
               </H3>
               <ul className="list-disc space-y-2 pl-5 text-sm text-slate-700">
@@ -100,7 +100,7 @@ export function FeaturedProjectSection() {
                 </Button>
               )}
               {featured.links.github && (
-                <Button asChild variant="secondary" size="sm">
+                <Button asChild variant="outline" size="sm">
                   <a
                     href={featured.links.github}
                     target="_blank"

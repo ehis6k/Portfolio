@@ -21,82 +21,70 @@ section[id] {
   }
 }
 
-/* Font family utilities (variables set by Next.js fonts in layout.tsx) */
-.font-sans {
-  font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-}
-
-.font-heading {
-  font-family: var(--font-family-heading);
-  font-weight: var(--font-weight-semibold, 600);
-}
-
-.font-mono {
-  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-}
-
-/* Default body styling */
-body {
-  min-height: 100vh;
-  background-color: var(--bg);
-  color: var(--fg);
-  font-family: var(--font-sans);
-  font-feature-settings: "liga" 1, "calt" 1;
-  -webkit-font-smoothing: antialiased;
-  line-height: 1.6;
-}
-
-/* Base typography styles */
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-family-heading);
-  color: var(--heading);
-  font-weight: var(--font-weight-semibold, 600);
-  line-height: 1.2;
-  letter-spacing: -0.02em; /* Tight tracking as per PRD */
-}
-
-h1, h2 {
-  font-weight: var(--font-weight-bold, 700); /* 700 for main headlines */
-}
-
-h1 {
-  font-size: 2.25rem; /* 36px */
-  line-height: 1.1;
-}
-
-h2 {
-  font-size: 1.875rem; /* 30px */
-  line-height: 1.2;
-}
-
-h3 {
-  font-size: 1.5rem; /* 24px */
-  line-height: 1.3;
-}
-
-p {
-  margin-bottom: 1rem;
-  max-width: 65ch;
-}
-
-/* Responsive typography */
-@media (min-width: 768px) {
-  h1 {
-    font-size: 3rem; /* 48px */
+/* Layered so that Tailwind utilities on a component win over these defaults */
+@layer base {
+  /* Default body styling */
+  body {
+    min-height: 100vh;
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-feature-settings: "liga" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
   }
-  
-  h2 {
+
+  /* Base typography styles */
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--heading);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.02em; /* Tight tracking as per PRD */
+  }
+
+  h1, h2 {
+    font-weight: 700; /* 700 for main headlines */
+  }
+
+  h1 {
     font-size: 2.25rem; /* 36px */
+    line-height: 1.1;
   }
-  
-  h3 {
-    font-size: 1.875rem; /* 30px */
-  }
-}
 
-@media (min-width: 1024px) {
-  h1 {
-    font-size: 3.75rem; /* 60px */
+  h2 {
+    font-size: 1.875rem; /* 30px */
+    line-height: 1.2;
+  }
+
+  h3 {
+    font-size: 1.5rem; /* 24px */
+    line-height: 1.3;
+  }
+
+  p {
+    margin-bottom: 1rem;
+    max-width: 65ch;
+  }
+
+  /* Responsive typography */
+  @media (min-width: 768px) {
+    h1 {
+      font-size: 3rem; /* 48px */
+    }
+
+    h2 {
+      font-size: 2.25rem; /* 36px */
+    }
+
+    h3 {
+      font-size: 1.875rem; /* 30px */
+    }
+  }
+
+  @media (min-width: 1024px) {
+    h1 {
+      font-size: 3.75rem; /* 60px */
+    }
   }
 }
 
@@ -275,8 +263,8 @@ p {
   --color-offwhite: #f8f9fa;
   
   /* Light Theme - Semantic Color Tokens */
-  /* Available as: bg-base, bg-surface, text-accent-primary, text-accent-secondary, text-high, text-muted */
-  --color-base: #f8f9fa;           /* Background */
+  /* No --color-base: it would make text-base set a colour too. */
+  /* Available as: bg-surface, text-accent-primary, text-accent-secondary, text-high, text-muted */
   --color-surface: #ffffff;        /* Surface/Cards */
   --color-accent-primary: #00d4aa;  /* Primary Accent (Teal) */
   --color-accent-secondary: #ffd700; /* Secondary Accent (Gold) */
@@ -312,9 +300,8 @@ p {
   --max-width-prose: 65ch;
   
   /* Typography - Font Families */
-  /* Available as: font-heading, font-mono */
-  --font-family-heading: var(--font-sans), Inter, system-ui, -apple-system, sans-serif;
-  --font-family-mono: var(--font-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  /* next/font sets --font-sans and --font-mono on <body>; headings share the body face */
+  --font-heading: var(--font-sans);
   
   /* Typography - Font Weights */
   /* Available as: font-semibold (600), font-bold (700) */
@@ -351,10 +338,4 @@ p {
   /* Featured/accent color (Gold) */
   --featured: #ffd700;
   --featured-foreground: #1a1a1a;
-  
-  /* Typography CSS Variables (for non-Tailwind styles) */
-  --font-heading: var(--font-family-heading);
-  --font-mono: var(--font-family-mono);
-  --font-weight-semibold: var(--font-weight-semibold, 600);
-  --font-weight-bold: var(--font-weight-bold, 700);
 }

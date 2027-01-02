@@ -108,7 +108,7 @@ export function ProjectCard({ project, className, onClick }: ProjectCardProps) {
               {project.links.demo && (
                 <Button
                   asChild
-                  variant="secondary"
+                  variant="outline"
                   size="sm"
                   className="flex-1 min-w-[120px] relative z-10"
                   onClick={(e) => e.stopPropagation()}
@@ -128,7 +128,7 @@ export function ProjectCard({ project, className, onClick }: ProjectCardProps) {
               {project.links.github && (
                 <Button
                   asChild
-                  variant="secondary"
+                  variant="outline"
                   size="sm"
                   className="flex-1 min-w-[120px] relative z-10"
                   onClick={(e) => e.stopPropagation()}
