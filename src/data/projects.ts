@@ -179,10 +179,14 @@ export const projects: Project[] = [
       "OpenAI API",
       "i18next",
     ],
-    image: "/assets/img/adullam/adullam_dev.jpeg",
+    image: "/assets/img/adullam/all_screens.jpeg",
     imageAlt:
-      "Adullam mobile app interface showing Bible journal entries and AI-powered insights",
-    gallery: ["/assets/img/adullam/adullam_dev.jpeg", "/assets/img/adullam/design.jpeg"],
+      "Adullam design board with six app screens: home, journal entry, biblical insight, library and profile",
+    gallery: [
+      "/assets/img/adullam/all_screens.jpeg",
+      "/assets/img/adullam/adullam_dev.jpeg",
+      "/assets/img/adullam/design.jpeg",
+    ],
     featured: false,
     links: {
       github: "https://github.com/ehis6k",
@@ -245,6 +249,7 @@ export const projects: Project[] = [
     image: "/assets/img/kdg/evalbike.jpeg",
     imageAlt:
       "EvaleBike evaluation platform dashboard showing telemetry data from electric bike test benches",
+    gallery: ["/assets/img/kdg/evalbike.jpeg", "/assets/img/kdg/evalbke.jpeg"],
     featured: false,
     affiliation: "Karel de Grote University College",
     links: {
