@@ -137,6 +137,7 @@ const Services = () => {
               <motion.div
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
+                tabIndex={-1} // whileTap would add a second tab stop around the link
                 className="inline-block"
               >
                 <Button 

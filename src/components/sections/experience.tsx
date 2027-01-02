@@ -21,7 +21,7 @@ export function ExperienceSection() {
           <div className="space-y-6 relative">
             <div className="flex items-center gap-3 mb-6">
               <Briefcase className="h-5 w-5 text-teal-ink" aria-hidden="true" />
-              <h3 className="text-sm font-semibold text-charcoal">
+              <h3 className="text-lg font-semibold text-charcoal">
                 Professional Experience
               </h3>
             </div>
@@ -87,7 +87,7 @@ export function ExperienceSection() {
           <div className="space-y-6">
             <div className="flex items-center gap-3 mb-6">
               <GraduationCap className="h-5 w-5 text-slate-600" aria-hidden="true" />
-              <h3 className="text-sm font-semibold text-charcoal">
+              <h3 className="text-lg font-semibold text-charcoal">
                 Education
               </h3>
             </div>

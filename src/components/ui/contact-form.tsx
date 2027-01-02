@@ -356,6 +356,7 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
           <motion.div
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
+            tabIndex={-1} // whileTap would add a second tab stop around the button
             className="pt-4"
           >
             <Button
@@ -412,7 +413,7 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
           Prefer to email directly? Contact me at{' '}
           <a
             href="mailto:gabrieluwaila@gmail.com"
-            className="text-teal hover:text-teal-light transition-colors underline underline-offset-2"
+            className="text-teal hover:text-teal-light transition-colors underline underline-offset-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal"
           >
             gabrieluwaila@gmail.com
           </a>
