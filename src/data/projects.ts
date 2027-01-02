@@ -179,10 +179,14 @@ export const projects: Project[] = [
       "OpenAI API",
       "i18next",
     ],
-    image: "/assets/img/adullam/adullam_dev.jpeg",
+    image: "/assets/img/adullam/all_screens.jpeg",
     imageAlt:
-      "Adullam mobile app interface showing Bible journal entries and AI-powered insights",
-    gallery: ["/assets/img/adullam/adullam_dev.jpeg", "/assets/img/adullam/design.jpeg"],
+      "Adullam design board with six app screens: home, journal entry, biblical insight, library and profile",
+    gallery: [
+      "/assets/img/adullam/all_screens.jpeg",
+      "/assets/img/adullam/adullam_dev.jpeg",
+      "/assets/img/adullam/design.jpeg",
+    ],
     featured: false,
     links: {
       github: "https://github.com/ehis6k",
@@ -198,9 +202,13 @@ export const projects: Project[] = [
     status: "completed",
     tags: ["AI/ML", "Reinforcement Learning", "Research"],
     stack: ["Python", "Multi-Agent Systems", "Reinforcement Learning", "React"],
-    image: "/assets/img/kdg/evalbike.jpeg", // Placeholder
+    image: "/assets/img/kdg/multi-agent-finance-app.jpg",
     imageAlt:
-      "Multi-agent system simulation interface showing agent interactions and learning progress",
+      "Multi-Agent Finance web app: transactions page with CSV upload and a manual entry form",
+    gallery: [
+      "/assets/img/kdg/multi-agent-finance-app.jpg",
+      "/assets/img/kdg/multi-agent-spending-analysis.jpg",
+    ],
     featured: false,
     affiliation: "Karel de Grote University College",
     links: {
@@ -217,9 +225,13 @@ export const projects: Project[] = [
     status: "completed",
     tags: ["Full-stack", "CI/CD", "Enterprise"],
     stack: ["Spring Boot", "React", "CI/CD", "Automated Testing"],
-    image: "/assets/img/kdg/evalbike.jpeg", // Placeholder
+    image: "/assets/img/kdg/keep-dishes-going-restaurants.jpg",
     imageAlt:
-      "CI/CD pipeline dashboard and application interface showing automated deployment status",
+      "Keep Dishes Going food delivery app: restaurant list with a cuisine filter",
+    gallery: [
+      "/assets/img/kdg/keep-dishes-going-restaurants.jpg",
+      "/assets/img/kdg/keep-dishes-going-menu.jpg",
+    ],
     featured: false,
     affiliation: "Karel de Grote University College",
     links: {
@@ -245,6 +257,7 @@ export const projects: Project[] = [
     image: "/assets/img/kdg/evalbike.jpeg",
     imageAlt:
       "EvaleBike evaluation platform dashboard showing telemetry data from electric bike test benches",
+    gallery: ["/assets/img/kdg/evalbike.jpeg", "/assets/img/kdg/evalbke.jpeg"],
     featured: false,
     affiliation: "Karel de Grote University College",
     links: {
@@ -261,9 +274,14 @@ export const projects: Project[] = [
     status: "completed",
     tags: ["AI/ML", "Deep Learning", "Research"],
     stack: ["Python", "PyTorch", "TensorFlow", "Neural Networks"],
-    image: "/assets/img/kdg/evalbike.jpeg", // Placeholder
+    image: "/assets/img/kdg/deep-learning-training-curves.jpg",
     imageAlt:
-      "Neural network training curves and reinforcement learning agent performance metrics",
+      "Training and validation loss and accuracy curves of an image classification model over 15 epochs",
+    gallery: [
+      "/assets/img/kdg/deep-learning-training-curves.jpg",
+      "/assets/img/kdg/deep-learning-gradcam.jpg",
+      "/assets/img/kdg/rl-reward-comparison.jpg",
+    ],
     featured: false,
     affiliation: "Karel de Grote University College",
     links: {

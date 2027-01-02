@@ -84,7 +84,7 @@ export function Navbar() {
         {/* Branding */}
         <Link
           href="/"
-          className="flex flex-col text-sm font-semibold tracking-tight text-charcoal hover:text-[#00a888] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 rounded"
+          className="flex flex-col text-sm font-semibold tracking-tight text-charcoal hover:text-teal-ink transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded"
           aria-label="Gabriel Uwaila - Back to home"
         >
           <span>{profile.name}</span>
@@ -100,7 +100,7 @@ export function Navbar() {
               <Link
                 key={section.href}
                 href={section.href}
-                className="hover:text-charcoal transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 rounded px-1"
+                className="hover:text-charcoal transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded px-1"
               >
                 {section.label}
               </Link>
@@ -111,7 +111,7 @@ export function Navbar() {
                   e.preventDefault();
                   handleNavigation(section);
                 }}
-                className="hover:text-charcoal transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 rounded px-1"
+                className="hover:text-charcoal transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded px-1"
               >
                 {section.label}
               </button>
@@ -127,7 +127,7 @@ export function Navbar() {
         {/* Mobile Menu Toggle */}
         <button
           ref={menuButtonRef}
-          className="md:hidden p-2 rounded-md text-slate-700 hover:bg-slate-100 hover:text-charcoal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2"
+          className="md:hidden p-2 rounded-md text-slate-700 hover:bg-slate-100 hover:text-charcoal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label="Toggle menu"
           aria-expanded={isMobileMenuOpen}
@@ -157,7 +157,7 @@ export function Navbar() {
                   href={section.href}
                   role="menuitem"
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-charcoal rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2"
+                  className="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-charcoal rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2"
                 >
                   {section.label}
                 </Link>
@@ -169,7 +169,7 @@ export function Navbar() {
                     e.preventDefault();
                     handleNavigation(section);
                   }}
-                  className="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-charcoal rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2"
+                  className="block w-full text-left px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-charcoal rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2"
                 >
                   {section.label}
                 </button>

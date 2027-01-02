@@ -72,7 +72,7 @@ export function ProjectGalleryCarousel({
 
   return (
     <div className={cn("relative flex flex-col w-full h-full group", className)}>
-      <div className="relative flex-1 w-full min-h-[300px] sm:min-h-[400px] overflow-hidden rounded-lg bg-[#f8fafc] border border-slate-200">
+      <div className="relative flex-1 w-full min-h-[300px] sm:min-h-[400px] overflow-hidden rounded-lg bg-slate-50 border border-slate-200">
         <AnimatePresence initial={false} custom={direction}>
           <motion.div
             key={currentIndex}
@@ -115,9 +115,9 @@ export function ProjectGalleryCarousel({
         {/* Navigation Buttons */}
         {safeImages.length > 1 && (
           <>
-            <div className="absolute left-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+            <div className="absolute left-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-200">
               <Button
-                variant="secondary"
+                variant="outline"
                 size="icon"
                 className="h-8 w-8 rounded-full bg-white/90 backdrop-blur-sm shadow-md text-slate-700 hover:bg-white hover:text-slate-900"
                 onClick={(e) => {
@@ -129,9 +129,9 @@ export function ProjectGalleryCarousel({
                 <span className="sr-only">Previous image</span>
               </Button>
             </div>
-            <div className="absolute right-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+            <div className="absolute right-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-200">
               <Button
-                variant="secondary"
+                variant="outline"
                 size="icon"
                 className="h-8 w-8 rounded-full bg-white/90 backdrop-blur-sm shadow-md text-slate-700 hover:bg-white hover:text-slate-900"
                 onClick={(e) => {
@@ -158,7 +158,7 @@ export function ProjectGalleryCarousel({
                 setCurrentIndex(index)
               }}
               className={cn(
-                "relative h-12 w-20 flex-shrink-0 overflow-hidden rounded-md border-2 transition-all",
+                "relative h-12 w-20 flex-shrink-0 overflow-hidden rounded-md border-2 transition-opacity",
                 currentIndex === index
                   ? "border-primary ring-2 ring-primary/20"
                   : "border-transparent opacity-60 hover:opacity-100"

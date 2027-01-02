@@ -31,7 +31,7 @@ export function Footer() {
           <div className="flex-1 border-t lg:border-t-0 lg:border-l border-slate-100 pt-8 lg:pt-0 lg:pl-10">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="space-y-2">
-                <span className="inline-flex items-center rounded-full bg-teal/10 px-2.5 py-0.5 text-xs font-medium text-teal">
+                <span className="inline-flex items-center rounded-full bg-teal/10 px-2.5 py-0.5 text-xs font-medium text-teal-ink">
                   Building
                 </span>
                 <p className="text-sm text-slate-600 leading-relaxed">
@@ -65,28 +65,28 @@ export function Footer() {
               href={profile.links.github}
               target="_blank"
               rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-teal transition-colors group"
+                className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-teal-ink transition-colors"
               aria-label="GitHub profile"
             >
-                <Github className="w-4 h-4 group-hover:scale-110 transition-transform" aria-hidden="true" />
+                <Github className="w-4 h-4" aria-hidden="true" />
               <span>GitHub</span>
             </a>
             <a
               href={profile.links.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-teal transition-colors group"
+                className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-teal-ink transition-colors"
               aria-label="LinkedIn profile"
             >
-                <Linkedin className="w-4 h-4 group-hover:scale-110 transition-transform" aria-hidden="true" />
+                <Linkedin className="w-4 h-4" aria-hidden="true" />
               <span>LinkedIn</span>
             </a>
             <a
               href={profile.links.email}
-                className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-teal transition-colors group"
+                className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-teal-ink transition-colors"
               aria-label="Send email"
             >
-                <Mail className="w-4 h-4 group-hover:scale-110 transition-transform" aria-hidden="true" />
+                <Mail className="w-4 h-4" aria-hidden="true" />
               <span>Email</span>
             </a>
             </div>

@@ -16,14 +16,14 @@ export function SkillsSection() {
           </Lead>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {skills.map((group) => (
-            <Card key={group.id} className="h-full flex flex-col">
-              <CardHeader className="flex-shrink-0">
+            <Card key={group.id} className="h-full">
+              <CardHeader>
                 <CardTitle className="text-base break-words leading-tight">{group.category}</CardTitle>
               </CardHeader>
-              <CardContent className="flex-1 flex flex-col">
-                <p className="mb-4 text-sm text-slate-700 leading-relaxed flex-1">
+              <CardContent>
+                <p className="mb-4 text-sm text-slate-700 leading-relaxed">
                   {group.description}
                 </p>
                 <div className="flex flex-wrap gap-1.5">

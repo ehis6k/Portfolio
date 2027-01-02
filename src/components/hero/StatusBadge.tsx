@@ -10,7 +10,7 @@ export interface StatusBadgeProps {
 export default function StatusBadge({ status, className }: StatusBadgeProps) {
   return (
     <div
-      className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-full border bg-white/5 border-white/10 text-xs font-mono text-[#00D4AA] max-w-full sm:max-w-md ${className || ""}`}
+      className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-full border bg-white/5 border-white/10 text-xs text-teal max-w-full sm:max-w-md ${className || ""}`}
       aria-live="polite"
       role="status"
       aria-label={`Status: ${status}`}

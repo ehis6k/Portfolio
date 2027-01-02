@@ -20,8 +20,8 @@ export function ExperienceSection() {
           {/* Work Experience Column */}
           <div className="space-y-6 relative">
             <div className="flex items-center gap-3 mb-6">
-              <Briefcase className="h-5 w-5 text-teal" aria-hidden="true" />
-              <h3 className="text-sm font-semibold text-charcoal uppercase tracking-wide">
+              <Briefcase className="h-5 w-5 text-teal-ink" aria-hidden="true" />
+              <h3 className="text-lg font-semibold text-charcoal">
                 Professional Experience
               </h3>
             </div>
@@ -54,9 +54,9 @@ export function ExperienceSection() {
                   <div className="absolute -left-1 top-0 bottom-0 w-1 bg-teal rounded-l-lg lg:hidden" />
                 )}
                 <CardHeader>
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="flex-1">
-                      <CardTitle className={cn(index === 0 && "text-[#00a888]")}>
+                  <div className="flex w-full min-w-0 items-start justify-between gap-3">
+                    <div className="flex-1 min-w-0">
+                      <CardTitle className={cn(index === 0 && "text-teal-ink")}>
                         {item.role}
                       </CardTitle>
                       <p className="text-sm text-slate-600 mt-1">
@@ -64,7 +64,7 @@ export function ExperienceSection() {
                         {item.location && ` · ${item.location}`}
                       </p>
                       <p className="text-xs text-slate-500 mt-1">
-                        {item.start} – {item.end}
+                        {item.start} to {item.end}
                       </p>
                     </div>
                     <Badge variant="outline">Work</Badge>
@@ -87,20 +87,20 @@ export function ExperienceSection() {
           <div className="space-y-6">
             <div className="flex items-center gap-3 mb-6">
               <GraduationCap className="h-5 w-5 text-slate-600" aria-hidden="true" />
-              <h3 className="text-sm font-semibold text-charcoal uppercase tracking-wide">
+              <h3 className="text-lg font-semibold text-charcoal">
                 Education
               </h3>
             </div>
 
             {education.map((item) => {
               const graduationYear = item.end !== "Present" ? item.end.slice(-2) : "";
-              const displayYear = item.end !== "Present" ? `Class of '${graduationYear}` : item.end;
+              const displayYear = item.end !== "Present" ? `Class of ’${graduationYear}` : item.end;
               
               return (
               <Card key={item.id}>
                 <CardHeader>
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="flex-1">
+                  <div className="flex w-full min-w-0 items-start justify-between gap-3">
+                    <div className="flex-1 min-w-0">
                       <CardTitle>{item.role}</CardTitle>
                       <p className="text-sm text-slate-600 mt-1">
                         {item.company}
