@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { heroContent, HeroContent } from "@/data/hero-content";
 import StatusBadge from "./StatusBadge";
 import HeroVisual from "./HeroVisual";
@@ -14,76 +14,59 @@ export interface HeroSectionProps {
   className?: string;
 }
 
-export default function HeroSection({ 
-  content = heroContent, 
-  className 
+export default function HeroSection({
+  content = heroContent,
+  className,
 }: HeroSectionProps) {
   return (
     <>
-      <section 
-        className={`min-h-[90svh] flex items-center justify-center relative overflow-hidden ${className || ""} bg-charcoal`}
+      <section
+        className={`on-night relative flex flex-col-reverse lg:flex-row lg:items-center lg:min-h-screen-under-nav ${className || ""}`}
       >
-        {/* Inner container with max-width and responsive grid */}
-        <div className="w-full max-w-[1280px] px-4 md:px-6 lg:px-8 mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center pt-8 pb-24 lg:py-12">
-          {/* Text/Content column - Desktop: cols 1-7, Mobile: full width */}
-          <div className="col-span-1 lg:col-span-7 flex flex-col gap-4 lg:gap-6 order-2 lg:order-1">
-            <StatusBadge status={content.status} />
-            <div className="space-y-4">
-              <h1 
-                className="font-heading font-bold text-3xl md:text-4xl lg:text-5xl leading-tight tracking-tight text-offwhite"
-              >
-                {content.headline}
-              </h1>
-              <p 
-                className="text-base md:text-lg leading-relaxed max-w-2xl text-slate-300"
-              >
-                {content.subheadline.replace(/\*\*/g, '')}
-              </p>
-              
-              {/* CTA Buttons */}
-              <div className="flex flex-wrap gap-3 pt-4">
-                {content.ctas.map((cta, index) => (
-                  <Button
-                    key={index}
-                    asChild
-                    variant={cta.variant || "primary"}
-                    size="lg"
-                  >
-                    <Link href={cta.href} className="group inline-flex items-center gap-2">
-                      {cta.label}
-                      <ArrowRight className="w-4 h-4 transition-transform duration-200 ease-out group-hover:translate-x-[2px]" />
-                    </Link>
-                  </Button>
-                ))}
-              </div>
+        <div className="container py-10 lg:py-16">
+          <div className="lg:w-[56%]">
+            <h1>{content.headline}</h1>
+            <p className="lead mt-6 text-ink-2">
+              {content.subheadline.replace(/\*\*/g, "")}
+            </p>
+
+            <div className="mt-10 flex flex-wrap gap-3">
+              {content.ctas.map((cta, index) => (
+                <Button
+                  key={index}
+                  asChild
+                  variant={cta.variant || "primary"}
+                  size="lg"
+                >
+                  <Link href={cta.href}>{cta.label}</Link>
+                </Button>
+              ))}
             </div>
-          </div>
-          
-          {/* Visual/Image column - Desktop: cols 8-12, Mobile: full width, appears first on mobile */}
-          <div className="col-span-1 lg:col-span-5 flex items-center justify-center relative order-1 lg:order-2">
-            <HeroVisual profileImage={content.profileImage} />
+
+            <StatusBadge status={content.status} className="mt-10" />
           </div>
         </div>
-        
-        {/* Scroll Indicator - bottom center with bounce animation */}
-        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10">
-          <button
-            onClick={() => {
-              const nextSection = document.getElementById('projects') || document.querySelector('section:not(:first-of-type)');
-              nextSection?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }}
-            className="flex flex-col items-center gap-2 text-offwhite hover:text-teal transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal rounded-md p-2"
-            aria-label="Scroll to next section"
-          >
-            <span className="text-xs opacity-70">Scroll</span>
-            <ChevronDown className="w-5 h-5 animate-subtle-bounce" />
-          </button>
-        </div>
+
+        <HeroVisual
+          profileImage={content.profileImage}
+          className="lg:absolute lg:inset-y-0 lg:right-0 lg:left-[60%]"
+        />
+
+        {/* A notch of the night ground in the portrait's lower corner */}
+        <button
+          type="button"
+          onClick={() => {
+            const nextSection = document.getElementById('projects') || document.querySelector('section:not(:first-of-type)');
+            nextSection?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }}
+          className="absolute bottom-0 left-[60%] z-2 hidden size-14 cursor-pointer items-center justify-center bg-paper text-ink transition-colors duration-200 hover:text-accent focus-visible:-outline-offset-4 active:text-accent lg:flex"
+          aria-label="Scroll to next section"
+        >
+          <ChevronDown className="size-6" aria-hidden="true" />
+        </button>
       </section>
-      
-      {/* TechTicker Credibility Band - immediately following hero section */}
+
       <TechTicker />
     </>
   );
 }
-

@@ -1,7 +1,3 @@
-"use client";
-
-import React from "react";
-
 export interface TechTickerProps {
   items?: string[];
   className?: string;
@@ -42,27 +38,19 @@ const defaultTechStack = [
   'TypeScript',
 ];
 
+/** One row that scrolls by touch, wheel or arrow keys; nothing moves by itself. */
 export default function TechTicker({ items = defaultTechStack, className }: TechTickerProps) {
-  // Create enough duplicates for truly seamless infinite scroll
-  // We create 4 sets total to ensure continuous scrolling on wide viewports
-  // Animation will move exactly 25% (one set) and loop seamlessly
-  const duplicatedItems = [...items, ...items, ...items, ...items];
-  
   return (
-    <div 
-      className={`w-full border-y border-white/5 bg-white/[0.02] py-4 font-mono text-sm text-slate-600 overflow-hidden relative ${className || ""}`}
-    >
-      {/* Infinite scrolling marquee from right to left - works on all viewports */}
-      <div className="flex overflow-hidden whitespace-nowrap">
-        <div className="flex animate-marquee items-center">
-          {duplicatedItems.map((item, index) => (
-            <span key={index} className="mx-12 whitespace-nowrap flex-shrink-0">
-              {item}
-            </span>
-          ))}
-        </div>
-      </div>
+    <div className={`on-night border-t border-rule ${className || ""}`}>
+      <ul
+        tabIndex={0}
+        aria-label="Tech stack"
+        className="flex gap-10 overflow-x-auto px-(--gutter) py-5 whitespace-nowrap text-ink-2 [scrollbar-width:none] focus-visible:-outline-offset-4"
+      >
+        {items.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
     </div>
   );
 }
-
