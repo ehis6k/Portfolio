@@ -35,7 +35,7 @@ export function ContactSection() {
               href={profile.links.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-slate-600 hover:text-charcoal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 rounded p-2"
+              className="text-slate-600 hover:text-charcoal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded p-2"
               aria-label="GitHub profile"
             >
               <Github className="w-6 h-6" aria-hidden="true" />
@@ -44,7 +44,7 @@ export function ContactSection() {
               href={profile.links.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-slate-600 hover:text-charcoal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 rounded p-2"
+              className="text-slate-600 hover:text-charcoal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded p-2"
               aria-label="LinkedIn profile"
             >
               <Linkedin className="w-6 h-6" aria-hidden="true" />

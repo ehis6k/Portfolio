@@ -41,6 +41,7 @@ export default function HeroVisual({ profileImage, className }: HeroVisualProps)
         {/* Geometric background element - code bracket SVG */}
         <div className="absolute inset-0 flex items-center justify-center opacity-10 z-0 pointer-events-none">
           <svg
+            aria-hidden="true"
             width="120"
             height="120"
             viewBox="0 0 120 120"

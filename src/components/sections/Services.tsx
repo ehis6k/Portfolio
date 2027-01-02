@@ -30,7 +30,7 @@ const ServiceCard = ({ service, index }: { service: Service; index: number }) =>
       <Card className="h-full flex flex-col hover:border-teal/50 transition-colors duration-300">
         <CardHeader>
           <div className="flex items-start space-x-4 mb-4">
-            <div className="w-12 h-12 bg-teal/10 rounded-xl flex items-center justify-center text-teal flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+            <div className="w-12 h-12 bg-teal/10 rounded-xl flex items-center justify-center text-teal-ink flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
               <Icon className="w-6 h-6" />
         </div>
             <div className="flex-1">
@@ -49,7 +49,7 @@ const ServiceCard = ({ service, index }: { service: Service; index: number }) =>
           <div className="space-y-2">
         {service.features.map((feature, idx) => (
           <div key={idx} className="flex items-center space-x-2">
-                <CheckCircle className="w-4 h-4 text-teal flex-shrink-0" />
+                <CheckCircle className="w-4 h-4 text-teal-ink flex-shrink-0" />
                 <span className="text-sm text-slate-700">
               {feature}
             </span>
@@ -73,7 +73,7 @@ const Services = () => {
           <div className="text-center mb-16">
             <SlideUp>
               <h1 className="text-4xl md:text-5xl font-bold text-charcoal mb-6">
-                <span className="text-teal">Services</span>
+                <span className="text-teal-ink">Services</span>
               </h1>
             </SlideUp>
             <SlideUp delay={0.2}>
@@ -90,7 +90,7 @@ const Services = () => {
           <div className="mb-16">
             <div className="flex items-center space-x-3 mb-8">
               <div className="w-10 h-10 bg-teal/10 rounded-xl flex items-center justify-center">
-                <Code className="w-5 h-5 text-teal" />
+                <Code className="w-5 h-5 text-teal-ink" />
               </div>
               <h2 className="text-2xl md:text-3xl font-bold text-charcoal">
                 Software Development

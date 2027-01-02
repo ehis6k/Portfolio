@@ -20,7 +20,7 @@ export function ExperienceSection() {
           {/* Work Experience Column */}
           <div className="space-y-6 relative">
             <div className="flex items-center gap-3 mb-6">
-              <Briefcase className="h-5 w-5 text-teal" aria-hidden="true" />
+              <Briefcase className="h-5 w-5 text-teal-ink" aria-hidden="true" />
               <h3 className="text-sm font-semibold text-charcoal uppercase tracking-wide">
                 Professional Experience
               </h3>
@@ -56,7 +56,7 @@ export function ExperienceSection() {
                 <CardHeader>
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex-1">
-                      <CardTitle className={cn(index === 0 && "text-[#00a888]")}>
+                      <CardTitle className={cn(index === 0 && "text-teal-ink")}>
                         {item.role}
                       </CardTitle>
                       <p className="text-sm text-slate-600 mt-1">

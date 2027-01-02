@@ -50,8 +50,7 @@ export default function TechTicker({ items = defaultTechStack, className }: Tech
   
   return (
     <div 
-      className={`w-full border-y border-white/5 bg-white/[0.02] py-4 font-mono text-sm overflow-hidden relative ${className || ""}`}
-      style={{ color: '#CBD5E1' }}
+      className={`w-full border-y border-white/5 bg-white/[0.02] py-4 font-mono text-sm text-slate-600 overflow-hidden relative ${className || ""}`}
     >
       {/* Infinite scrolling marquee from right to left - works on all viewports */}
       <div className="flex overflow-hidden whitespace-nowrap">

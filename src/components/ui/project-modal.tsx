@@ -105,7 +105,7 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
 
             <div className="mt-8 pt-6 border-t border-slate-200 flex flex-col sm:flex-row gap-3">
               {project.links.demo && (
-                <Button asChild className="flex-1 bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-600 hover:to-emerald-600 text-white shadow-lg shadow-teal-500/20">
+                <Button asChild className="flex-1">
                   <a href={project.links.demo} target="_blank" rel="noopener noreferrer">
                     <ExternalLink className="w-4 h-4 mr-2" />
                     Live Demo

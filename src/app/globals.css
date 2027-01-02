@@ -150,6 +150,11 @@ section[id] {
   will-change: transform;
 }
 
+.animate-marquee:hover,
+.animate-marquee:focus-within {
+  animation-play-state: paused;
+}
+
 /* Reduced motion support for accessibility */
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -206,7 +211,7 @@ section[id] {
   
   /* Focus styles for better accessibility */
   .focus-visible {
-    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2;
   }
 
   /* Glass effect for light theme - subtle background with backdrop blur */
@@ -257,7 +262,7 @@ section[id] {
 @theme inline {
   /* PRD Color Palette - Available as Tailwind utilities (bg-teal, text-charcoal, etc.) */
   --color-teal: #00d4aa;
-  --color-teal-dark: #00a888; /* Darker variant for better text contrast on light backgrounds */
+  --color-teal-ink: #00755e; /* Teal for text, icons and focus rings on light surfaces */
   --color-gold: #ffd700;
   --color-charcoal: #1a1a1a;
   --color-offwhite: #f8f9fa;

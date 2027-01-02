@@ -265,7 +265,7 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
                 <FormControl>
                   <Input
                     placeholder="Enter your full name"
-                    className="bg-transparent border-0 border-b border-white/20 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 transition-colors placeholder:text-white/30"
+                    className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-white/50"
                     style={{ color: '#F8F9FA' }}
                     {...field}
                   />
@@ -291,7 +291,7 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
                   <Input
                     type="email"
                     placeholder="your.email@example.com"
-                    className="bg-transparent border-0 border-b border-white/20 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 transition-colors placeholder:text-white/30"
+                    className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-white/50"
                     style={{ color: '#F8F9FA' }}
                     {...field}
                   />
@@ -315,8 +315,8 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
                 </FormLabel>
                 <Select onValueChange={field.onChange} defaultValue={field.value}>
                   <FormControl>
-                    <SelectTrigger className="bg-transparent border-0 border-b border-white/20 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 transition-colors" style={{ color: '#F8F9FA' }}>
-                      <SelectValue placeholder="Select a service" className="placeholder:text-white/30" />
+                    <SelectTrigger className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0" style={{ color: '#F8F9FA' }}>
+                      <SelectValue placeholder="Select a service" className="placeholder:text-white/50" />
                     </SelectTrigger>
                   </FormControl>
                   <SelectContent className="bg-[#1A1A1A] border border-white/20">
@@ -351,7 +351,7 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
                 <FormControl>
                   <Textarea
                     placeholder="Tell me about your project, timeline, and any specific requirements..."
-                    className="min-h-[120px] bg-transparent border-0 border-b border-white/20 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 resize-none transition-colors placeholder:text-white/30"
+                    className="min-h-[120px] bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 resize-none placeholder:text-white/50"
                     style={{ color: '#F8F9FA' }}
                     {...field}
                   />
@@ -370,7 +370,7 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="w-full bg-[#00D4AA] text-[#1A1A1A] hover:bg-[#26E0C4] font-semibold py-3 px-6 rounded-lg transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00D4AA] focus-visible:ring-offset-2 focus-visible:ring-offset-[#1A1A1A]"
+              className="w-full bg-[#00D4AA] text-[#1A1A1A] hover:bg-[#26E0C4] font-semibold py-3 px-6 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00D4AA] focus-visible:ring-offset-2 focus-visible:ring-offset-[#1A1A1A]"
             >
               {isSubmitting ? (
                 <>
