@@ -309,10 +309,10 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
                 <Select onValueChange={field.onChange} defaultValue={field.value}>
                   <FormControl>
                     <SelectTrigger className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-teal focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 text-offwhite">
-                      <SelectValue placeholder="Select a service" className="placeholder:text-white/50" />
+                      <SelectValue placeholder="Select a service" />
                     </SelectTrigger>
                   </FormControl>
-                  <SelectContent className="bg-charcoal border border-white/20">
+                  <SelectContent className="bg-charcoal border border-white/40">
                     {serviceOptions.map((option) => (
                       <SelectItem
                         key={option.value}

@@ -94,7 +94,7 @@ export function ExperienceSection() {
 
             {education.map((item) => {
               const graduationYear = item.end !== "Present" ? item.end.slice(-2) : "";
-              const displayYear = item.end !== "Present" ? `Class of '${graduationYear}` : item.end;
+              const displayYear = item.end !== "Present" ? `Class of ’${graduationYear}` : item.end;
               
               return (
               <Card key={item.id}>

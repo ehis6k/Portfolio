@@ -157,8 +157,7 @@ section[id] {
   will-change: transform;
 }
 
-.animate-marquee:hover,
-.animate-marquee:focus-within {
+.animate-marquee:hover {
   animation-play-state: paused;
 }
 

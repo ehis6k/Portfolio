@@ -115,7 +115,7 @@ export function ProjectGalleryCarousel({
         {/* Navigation Buttons */}
         {safeImages.length > 1 && (
           <>
-            <div className="absolute left-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+            <div className="absolute left-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-200">
               <Button
                 variant="outline"
                 size="icon"
@@ -129,7 +129,7 @@ export function ProjectGalleryCarousel({
                 <span className="sr-only">Previous image</span>
               </Button>
             </div>
-            <div className="absolute right-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+            <div className="absolute right-2 top-1/2 -translate-y-1/2 z-10 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-200">
               <Button
                 variant="outline"
                 size="icon"
