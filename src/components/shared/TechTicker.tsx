@@ -38,14 +38,13 @@ const defaultTechStack = [
   'TypeScript',
 ];
 
-/** One row that scrolls by touch, wheel or arrow keys; nothing moves by itself. */
+/** Every tool at once; nothing moves or hides. */
 export default function TechTicker({ items = defaultTechStack, className }: TechTickerProps) {
   return (
     <div className={`on-night border-t border-rule ${className || ""}`}>
       <ul
-        tabIndex={0}
         aria-label="Tech stack"
-        className="flex gap-10 overflow-x-auto px-(--gutter) py-5 whitespace-nowrap text-ink-2 [scrollbar-width:none] focus-visible:-outline-offset-4"
+        className="container flex flex-wrap gap-x-8 gap-y-2 py-8 text-ink-2"
       >
         {items.map((item) => (
           <li key={item}>{item}</li>

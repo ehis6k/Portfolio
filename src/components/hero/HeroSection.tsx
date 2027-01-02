@@ -19,11 +19,9 @@ export default function HeroSection({
   className,
 }: HeroSectionProps) {
   return (
-    <>
-      <section
-        className={`on-night relative flex flex-col-reverse lg:flex-row lg:items-center lg:min-h-screen-under-nav ${className || ""}`}
-      >
-        <div className="container py-10 lg:py-16">
+    <section className={`lg:flex lg:flex-col lg:min-h-screen-under-nav ${className || ""}`}>
+      <div className="on-night relative flex flex-col-reverse lg:flex-row lg:flex-1 lg:items-center">
+        <div className="container py-10">
           <div className="lg:w-[56%]">
             <h1>{content.headline}</h1>
             <p className="lead mt-6 text-ink-2">
@@ -64,9 +62,9 @@ export default function HeroSection({
         >
           <ChevronDown className="size-6" aria-hidden="true" />
         </button>
-      </section>
+      </div>
 
       <TechTicker />
-    </>
+    </section>
   );
 }
