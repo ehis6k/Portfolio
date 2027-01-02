@@ -5,27 +5,25 @@ import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "@/lib/utils"
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0",
+  "inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-card border font-medium transition-[background-color,border-color,translate] duration-200 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus active:translate-y-px disabled:cursor-not-allowed disabled:opacity-55 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
   {
     variants: {
       variant: {
         primary:
-          "bg-teal text-charcoal hover:bg-teal-light focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal ease-out",
+          "border-transparent bg-accent text-accent-ink hover:bg-accent-hover",
         secondary:
-          "border border-white/30 bg-white/[0.08] text-offwhite hover:bg-white/[0.12] hover:border-white/40 focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal ease-out",
+          "border-muted bg-transparent text-ink hover:border-ink hover:bg-paper-2",
         outline:
-          "border border-border bg-white/80 text-charcoal hover:bg-white hover:border-teal/70 focus-visible:ring-teal-ink",
-        ghost:
-          "text-charcoal hover:bg-accent-soft focus-visible:ring-teal-ink",
-        link: "text-teal-ink underline-offset-4 hover:underline hover:text-charcoal focus-visible:ring-teal-ink",
-        destructive:
-          "bg-red-600 text-white hover:bg-red-700 focus-visible:ring-red-500",
+          "border-muted bg-transparent text-ink hover:border-ink hover:bg-paper-2",
+        ghost: "border-transparent text-ink hover:bg-paper-2",
+        link: "border-transparent text-ink underline underline-offset-4 hover:decoration-2",
+        destructive: "border-transparent bg-error text-paper hover:bg-error/90",
       },
       size: {
-        sm: "h-8 px-3 text-sm",
-        md: "h-9 px-4 text-sm",
-        lg: "h-10 px-6 text-base",
-        icon: "h-9 w-9",
+        sm: "h-11 px-4 text-base",
+        md: "h-12 px-5 text-base",
+        lg: "h-12 px-6 text-base",
+        icon: "size-11",
       },
     },
     defaultVariants: {

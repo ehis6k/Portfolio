@@ -2,8 +2,7 @@ import { cn } from "@/lib/utils";
 import * as React from "react";
 
 /**
- * Typography components with responsive scale and 65ch measure
- * Following PRD: "Clean, Precise Engineering Journal" aesthetic
+ * Typography components. Sizes come from base.css (h1, h2, h3, .lead).
  */
 
 export function H1({
@@ -13,7 +12,7 @@ export function H1({
   return (
     <h1
       className={cn(
-        "text-3xl font-semibold tracking-tight text-charcoal md:text-4xl lg:text-5xl",
+        "text-ink",
         className
       )}
       {...props}
@@ -28,7 +27,7 @@ export function H2({
   return (
     <h2
       className={cn(
-        "text-2xl font-semibold tracking-tight text-charcoal md:text-3xl",
+        "text-ink",
         className
       )}
       {...props}
@@ -43,7 +42,7 @@ export function H3({
   return (
     <h3
       className={cn(
-        "text-xl font-semibold tracking-tight text-charcoal md:text-2xl",
+        "text-ink",
         className
       )}
       {...props}
@@ -58,7 +57,7 @@ export function H4({
   return (
     <h4
       className={cn(
-        "text-lg font-semibold tracking-tight text-charcoal md:text-xl",
+        "font-display text-xl text-ink",
         className
       )}
       {...props}
@@ -73,8 +72,7 @@ export function Lead({
   return (
     <p
       className={cn(
-        "text-base text-slate-700 md:text-lg leading-relaxed",
-        "max-w-prose",
+        "lead text-ink-2",
         className
       )}
       {...props}
@@ -89,7 +87,7 @@ export function Body({
   return (
     <p
       className={cn(
-        "text-sm text-slate-700 md:text-base leading-relaxed",
+        "text-base text-ink-2",
         "max-w-prose",
         className
       )}
@@ -104,7 +102,7 @@ export function Small({
 }: React.HTMLAttributes<HTMLElement>) {
   return (
     <small
-      className={cn("text-xs text-slate-600 md:text-sm", className)}
+      className={cn("text-xs text-muted md:text-sm", className)}
       {...props}
     />
   );
@@ -117,8 +115,8 @@ export function Code({
   return (
     <code
       className={cn(
-        "font-mono text-sm bg-slate-100 text-slate-900 px-1.5 py-0.5 rounded",
-        "border border-slate-200",
+        "font-mono text-sm bg-paper-2 text-ink px-1.5 py-0.5 rounded",
+        "border border-rule",
         className
       )}
       {...props}
@@ -133,8 +131,8 @@ export function Pre({
   return (
     <pre
       className={cn(
-        "font-mono text-sm bg-slate-50 text-slate-900 p-4 rounded-lg overflow-x-auto",
-        "border border-slate-200",
+        "font-mono text-sm bg-paper-2 text-ink p-4 rounded-lg overflow-x-auto",
+        "border border-rule",
         "max-w-full",
         className
       )}

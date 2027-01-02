@@ -11,7 +11,7 @@ Visit the live portfolio at: gabrieluwaila.com
 This portfolio website represents my journey as a developer and content creator. It features:
 
 - **Personal Branding**: Professional presentation of my skills, experience, and projects
-- **Modern Design**: Elegant light-themed interface with teal and gold accents
+- **Modern Design**: Dark hero and light pages with one teal accent
 - **Responsive Layout**: Optimized for all devices and screen sizes
 - **Performance Focused**: Built with Next.js 15 and optimized for speed
 
@@ -36,9 +36,8 @@ This portfolio website represents my journey as a developer and content creator.
 ## ✨ Features
 
 ### 🎨 Design & UX
-- **Light Theme**: Clean, modern light color scheme with teal and gold accents
-- **Smooth Animations**: Framer Motion powered transitions and micro-interactions
-- **Glass Morphism**: Subtle glass effects with backdrop blur on navigation
+- **One system**: Solway and Hanken Grotesk, one teal accent, tokens in `src/app/tokens.css`, rules in `design.md`
+- **Quiet motion**: No scroll reveals; Framer Motion only in the project gallery and the scroll-to-top button
 - **Responsive Design**: Mobile-first approach with adaptive layouts
 - **Accessibility**: Full keyboard navigation, ARIA labels, and reduced motion support
 
@@ -134,12 +133,11 @@ Portfolio/
 
 ## 🎨 Design & Color Scheme
 
-**Modern minimalist** light theme with:
-- **Base**: `#f8f9fa` (Off-white background), `#ffffff` (White surfaces)
-- **Text**: `#111827` (High), `#64748b` (Muted), `#1a1a1a` (Headings)
-- **Accents**: `#00d4aa` (Teal - primary), `#ffd700` (Gold - secondary)
-- **Design**: Light-first, subtle animations, accessibility-focused
-- Colors defined in `globals.css` with CSS variables and Tailwind utilities
+See `design.md` for the locked system and `src/app/tokens.css` for the values.
+
+- **Ground**: light teal-tinted paper, with night (near-black green) for the hero, nav and footer
+- **Accent**: `#00d4aa` (teal); `#00755e` for teal text on light surfaces
+- **Type**: Solway for headings, Hanken Grotesk for everything else
 
 ## 📈 Performance
 

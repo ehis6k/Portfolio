@@ -25,7 +25,7 @@ export const AnimatedCard = ({ children, className = '', delay = 0 }: AnimatedCa
         y: -5,
         transition: { duration: 0.2 }
       }}
-      className={`group rounded-xl border bg-card/50 backdrop-blur-sm p-6 text-card-foreground shadow-lg hover:shadow-xl transition-all duration-300 hover:border-primary/30 ${className}`}
+      className={`group rounded-card border border-rule p-6 text-ink ${className}`}
     >
       {children}
     </motion.div>
@@ -192,11 +192,11 @@ export const GradientButton = ({
   variant = 'primary',
   className = '' 
 }: GradientButtonProps) => {
-  const baseClasses = "group relative px-6 py-3 rounded-full font-semibold transition-all duration-300 overflow-hidden"
+  const baseClasses = "group relative px-6 py-3 rounded-card font-medium"
   
   const variantClasses = {
-    primary: "bg-gradient-to-r from-blue-500 to-purple-600 text-white shadow-lg hover:shadow-xl",
-    secondary: "border-2 border-primary/30 text-foreground hover:bg-primary/10"
+    primary: "bg-accent text-accent-ink hover:bg-accent-hover",
+    secondary: "border border-muted text-ink hover:bg-paper-2"
   }
 
   const MotionComponent = motion.a || motion.button
@@ -210,9 +210,6 @@ export const GradientButton = ({
       onClick={onClick}
     >
       <span className="relative z-10">{children}</span>
-      {variant === 'primary' && (
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-600 to-purple-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-      )}
     </MotionComponent>
   )
 
