@@ -1,10 +1,10 @@
-/* Hallmark · shape: Portfolio Grid · genre: editorial · theme: brand · redesign: full
- * paper: oklch(97% 0.008 172) · accent: oklch(77.5% 0.151 172) · display: Solway · body: Hanken Grotesk · hero: Stage (/), Banner (/services), Counter (/contact) · nav: night slab, three-part, four real destinations · footer: mast with the now, next and learning lines · signature: the portrait at full screen height, cut flush to the night ground
+/* Hallmark · shape: Portfolio Grid after a résumé · genre: editorial · theme: brand · redesign: full
+ * paper: oklch(97% 0.008 172) · accent: oklch(77.5% 0.151 172) · display: Solway · body: Hanken Grotesk · hero: Stage (/), Banner (/services), Counter (/contact) · nav: night slab, three-part, four real destinations · footer: mast with the now, next and learning lines · signature: the portrait cut flush to the night ground, off the right edge
  * axes: light/slab-serif/chromatic-teal · posture: Committed, teal field on one closing band · job: hire · draw: 99ec38 · imagery: the owner's photographs · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V3 · weakest: V, a portrait beside text is the common hero; the portrait bleeds off the edge at full height instead of sitting in a frame */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V3 · weakest: V, a portrait beside text is the common hero; the portrait bleeds off the edge instead of sitting in a frame */
+/* Hallmark · hero-review: fix · 3 findings · 3 resolved · finish-review: subagent · 7 findings · 6 resolved 1 unresolved (the chevron keeps its old target, #projects) */
 /* Hallmark · waive 44c · /services is a Banner, so its list starts on the first screen; /contact is a Counter, where the form is the visual · this script reads one posture for three routes */
 /* Hallmark · waive 79 · /services is a Banner: the space under its hero is the services list, not an empty band · the hero ends at 576px on purpose */
-/* Hallmark · waive 59 · the 21px gap is the tech stack row, docked to the foot of the hero on the same night ground · every other section gap is 140px or more */
 /* Hallmark · waive 81 · data-slot here is the shadcn name on form controls, form-item and form-control · these are fields in the Get a quote form, a section with no project picture to show */
 /* Hallmark · dismissed 77 · /contact is one form and the footer, all the content the page has */
 /* Hallmark · dismissed F18 · data-slot="form-label" is a shadcn label, not a picture slot; project pictures are replaced in data/projects.ts */
