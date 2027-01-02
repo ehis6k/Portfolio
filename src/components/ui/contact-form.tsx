@@ -223,16 +223,14 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
       {!hideHeader && (
         <div className="mb-8">
           <h3 
-            className="text-2xl md:text-3xl font-bold mb-2"
-            style={{ color: '#F8F9FA' }}
+            className="text-2xl md:text-3xl font-bold mb-2 text-offwhite"
           >
             Send a message
           </h3>
           <p 
-            className="text-base leading-relaxed"
-            style={{ color: '#CBD5E1' }}
+            className="text-base leading-relaxed text-slate-300"
           >
-            Fill out the form and I'll reply with a quote and next steps.
+            Fill out the form and I’ll reply with a quote and next steps.
           </p>
         </div>
       )}
@@ -257,16 +255,14 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             render={({ field }) => (
               <FormItem className="space-y-2">
                 <FormLabel 
-                  className="text-sm font-semibold block"
-                  style={{ color: '#F8F9FA' }}
+                  className="text-sm font-semibold block text-offwhite"
                 >
-                  Name <span className="text-xs font-normal" style={{ color: '#94A3B8' }}>(required)</span>
+                  Name <span className="text-xs font-normal text-slate-400">(required)</span>
                 </FormLabel>
                 <FormControl>
                   <Input
                     placeholder="Enter your full name"
-                    className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-white/50"
-                    style={{ color: '#F8F9FA' }}
+                    className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-teal focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-white/50 text-offwhite"
                     {...field}
                   />
                 </FormControl>
@@ -282,17 +278,15 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             render={({ field }) => (
               <FormItem className="space-y-2">
                 <FormLabel 
-                  className="text-sm font-semibold block"
-                  style={{ color: '#F8F9FA' }}
+                  className="text-sm font-semibold block text-offwhite"
                 >
-                  Email <span className="text-xs font-normal" style={{ color: '#94A3B8' }}>(required)</span>
+                  Email <span className="text-xs font-normal text-slate-400">(required)</span>
                 </FormLabel>
                 <FormControl>
                   <Input
                     type="email"
                     placeholder="your.email@example.com"
-                    className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-white/50"
-                    style={{ color: '#F8F9FA' }}
+                    className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-teal focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-white/50 text-offwhite"
                     {...field}
                   />
                 </FormControl>
@@ -308,23 +302,22 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             render={({ field }) => (
               <FormItem className="space-y-2">
                 <FormLabel 
-                  className="text-sm font-semibold block"
-                  style={{ color: '#F8F9FA' }}
+                  className="text-sm font-semibold block text-offwhite"
                 >
-                  Service Interest <span className="text-xs font-normal" style={{ color: '#94A3B8' }}>(required)</span>
+                  Service Interest <span className="text-xs font-normal text-slate-400">(required)</span>
                 </FormLabel>
                 <Select onValueChange={field.onChange} defaultValue={field.value}>
                   <FormControl>
-                    <SelectTrigger className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0" style={{ color: '#F8F9FA' }}>
+                    <SelectTrigger className="bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-teal focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 text-offwhite">
                       <SelectValue placeholder="Select a service" className="placeholder:text-white/50" />
                     </SelectTrigger>
                   </FormControl>
-                  <SelectContent className="bg-[#1A1A1A] border border-white/20">
+                  <SelectContent className="bg-charcoal border border-white/20">
                     {serviceOptions.map((option) => (
                       <SelectItem
                         key={option.value}
                         value={option.value}
-                        className="text-[#F8F9FA] hover:bg-white/10 focus:bg-white/10"
+                        className="text-offwhite hover:bg-white/10 focus:bg-white/10"
                       >
                         {option.label}
                       </SelectItem>
@@ -343,16 +336,14 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             render={({ field }) => (
               <FormItem className="space-y-2">
                 <FormLabel 
-                  className="text-sm font-semibold block"
-                  style={{ color: '#F8F9FA' }}
+                  className="text-sm font-semibold block text-offwhite"
                 >
-                  Message <span className="text-xs font-normal" style={{ color: '#94A3B8' }}>(required)</span>
+                  Message <span className="text-xs font-normal text-slate-400">(required)</span>
                 </FormLabel>
                 <FormControl>
                   <Textarea
-                    placeholder="Tell me about your project, timeline, and any specific requirements..."
-                    className="min-h-[120px] bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-[#00D4AA] focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 resize-none placeholder:text-white/50"
-                    style={{ color: '#F8F9FA' }}
+                    placeholder="Tell me about your project, timeline, and any specific requirements…"
+                    className="min-h-[120px] bg-transparent border-0 border-b border-white/40 rounded-none px-0 py-2 focus:border-teal focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 resize-none placeholder:text-white/50 text-offwhite"
                     {...field}
                   />
                 </FormControl>
@@ -370,12 +361,12 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="w-full bg-[#00D4AA] text-[#1A1A1A] hover:bg-[#26E0C4] font-semibold py-3 px-6 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00D4AA] focus-visible:ring-offset-2 focus-visible:ring-offset-[#1A1A1A]"
+              className="w-full bg-teal text-charcoal hover:bg-teal-light font-semibold py-3 px-6 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal"
             >
               {isSubmitting ? (
                 <>
                   <Loader2 className="w-5 h-5 mr-2 animate-spin" />
-                  Sending Message...
+                  Sending Message…
                 </>
               ) : (
                 <>
@@ -394,7 +385,7 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
               className="flex items-center space-x-2 text-green-400 bg-green-400/10 border border-green-400/20 rounded-lg p-3"
             >
               <CheckCircle className="w-5 h-5" />
-              <span>Message sent. I'll get back to you soon.</span>
+              <span>Message sent. I’ll get back to you soon.</span>
             </motion.div>
           )}
 
@@ -416,13 +407,12 @@ const ContactForm = ({ className, hideHeader = false }: ContactFormProps) => {
       {/* Additional Contact Info */}
       <div className="mt-8 pt-6 border-t border-white/10">
         <p 
-          className="text-sm text-center"
-          style={{ color: '#CBD5E1' }}
+          className="text-sm text-center text-slate-300"
         >
           Prefer to email directly? Contact me at{' '}
           <a
             href="mailto:gabrieluwaila@gmail.com"
-            className="text-[#00D4AA] hover:text-[#26E0C4] transition-colors underline underline-offset-2"
+            className="text-teal hover:text-teal-light transition-colors underline underline-offset-2"
           >
             gabrieluwaila@gmail.com
           </a>

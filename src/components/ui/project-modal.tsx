@@ -31,7 +31,7 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
       <DialogContent className="max-w-6xl w-[95vw] h-[90vh] sm:h-auto max-h-[90vh] overflow-y-auto sm:overflow-visible p-0 gap-0">
         <div className="grid grid-cols-1 lg:grid-cols-3 h-full lg:h-[600px]">
           {/* Left Column: Text Content (1/3 width) */}
-          <div className="col-span-1 p-6 lg:p-8 flex flex-col h-full overflow-y-auto border-b lg:border-b-0 lg:border-r border-border/50 bg-[#ffffff]">
+          <div className="col-span-1 p-6 lg:p-8 flex flex-col h-full overflow-y-auto border-b lg:border-b-0 lg:border-r border-border/50 bg-surface">
             <DialogHeader className="p-0 mb-6 text-left">
               <div className="flex flex-wrap gap-2 mb-3">
                 <Badge
@@ -65,7 +65,7 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
 
             <div className="flex-1 space-y-6">
               <div>
-                <h4 className="text-sm font-semibold text-slate-900 uppercase tracking-wider mb-2">
+                <h4 className="text-sm font-semibold text-slate-900 mb-2">
                   About
                 </h4>
                 <p className="text-slate-600 leading-relaxed">
@@ -74,7 +74,7 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
               </div>
 
               <div>
-                <h4 className="text-sm font-semibold text-slate-900 uppercase tracking-wider mb-2">
+                <h4 className="text-sm font-semibold text-slate-900 mb-2">
                   Tech Stack
                 </h4>
                 <div className="flex flex-wrap gap-2">
@@ -88,15 +88,15 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
 
               {project.caseStudy && (
                 <div>
-                   <h4 className="text-sm font-semibold text-slate-900 uppercase tracking-wider mb-2">
+                   <h4 className="text-sm font-semibold text-slate-900 mb-2">
                     Case Study
                   </h4>
                   <div className="space-y-3 text-sm text-slate-600">
                     <p>
-                      <strong className="text-slate-900">Problem:</strong> {project.caseStudy.problem.substring(0, 100)}...
+                      <strong className="text-slate-900">Problem:</strong> {project.caseStudy.problem.substring(0, 100)}…
                     </p>
                     <p>
-                      <strong className="text-slate-900">Architecture:</strong> {project.caseStudy.architecture.substring(0, 100)}...
+                      <strong className="text-slate-900">Architecture:</strong> {project.caseStudy.architecture.substring(0, 100)}…
                     </p>
                   </div>
                 </div>
@@ -124,7 +124,7 @@ export function ProjectModal({ project, open, onOpenChange }: ProjectModalProps)
           </div>
 
           {/* Right Column: Carousel (2/3 width) */}
-          <div className="col-span-1 lg:col-span-2 p-6 lg:p-8 flex items-center justify-center bg-[#f8fafc]">
+          <div className="col-span-1 lg:col-span-2 p-6 lg:p-8 flex items-center justify-center bg-slate-50">
             <ProjectGalleryCarousel 
               images={images} 
               projectName={project.name} 

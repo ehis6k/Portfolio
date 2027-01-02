@@ -72,7 +72,7 @@ export function ProjectGalleryCarousel({
 
   return (
     <div className={cn("relative flex flex-col w-full h-full group", className)}>
-      <div className="relative flex-1 w-full min-h-[300px] sm:min-h-[400px] overflow-hidden rounded-lg bg-[#f8fafc] border border-slate-200">
+      <div className="relative flex-1 w-full min-h-[300px] sm:min-h-[400px] overflow-hidden rounded-lg bg-slate-50 border border-slate-200">
         <AnimatePresence initial={false} custom={direction}>
           <motion.div
             key={currentIndex}
@@ -158,7 +158,7 @@ export function ProjectGalleryCarousel({
                 setCurrentIndex(index)
               }}
               className={cn(
-                "relative h-12 w-20 flex-shrink-0 overflow-hidden rounded-md border-2 transition-all",
+                "relative h-12 w-20 flex-shrink-0 overflow-hidden rounded-md border-2 transition-opacity",
                 currentIndex === index
                   ? "border-primary ring-2 ring-primary/20"
                   : "border-transparent opacity-60 hover:opacity-100"

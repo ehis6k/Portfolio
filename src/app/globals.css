@@ -5,6 +5,11 @@ html {
   scroll-behavior: smooth;
 }
 
+html,
+body {
+  overflow-x: clip;
+}
+
 /* Scroll margin for sticky navbar - ensures focused content isn't obscured */
 section[id] {
   scroll-margin-top: 5rem; /* 80px - accounts for navbar (h-14 = 56px) + safe padding */
@@ -44,6 +49,7 @@ section[id] {
 
   h1, h2 {
     font-weight: 700; /* 700 for main headlines */
+    text-wrap: balance;
   }
 
   h1 {
@@ -64,6 +70,7 @@ section[id] {
   p {
     margin-bottom: 1rem;
     max-width: 65ch;
+    text-wrap: pretty;
   }
 
   /* Responsive typography */
@@ -262,6 +269,7 @@ section[id] {
 @theme inline {
   /* PRD Color Palette - Available as Tailwind utilities (bg-teal, text-charcoal, etc.) */
   --color-teal: #00d4aa;
+  --color-teal-light: #26e0c4; /* Hover fill on teal buttons */
   --color-teal-ink: #00755e; /* Teal for text, icons and focus rings on light surfaces */
   --color-gold: #ffd700;
   --color-charcoal: #1a1a1a;
@@ -280,6 +288,8 @@ section[id] {
   --color-slate-50: #f8fafc;
   --color-slate-100: #f1f5f9;
   --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
   --color-slate-600: #475569;
   --color-slate-700: #334155;
   --color-slate-800: #1e293b;

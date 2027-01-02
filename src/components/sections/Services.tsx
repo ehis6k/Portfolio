@@ -132,7 +132,7 @@ const Services = () => {
               </h3>
               <p className="text-slate-600 mb-8 max-w-2xl mx-auto">
                 I offer lower rates for students and educational projects.
-                Email me with what you need and I'll send a quote.
+                Email me with what you need and I’ll send a quote.
               </p>
               <motion.div
                 whileHover={{ scale: 1.05 }}

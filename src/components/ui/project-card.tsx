@@ -41,12 +41,12 @@ export function ProjectCard({ project, className, onClick }: ProjectCardProps) {
             alt={project.imageAlt}
             fill
             sizes="(min-width: 1024px) 320px, (min-width: 768px) 50vw, 100vw"
-            className="object-cover transition-transform duration-500 group-hover:scale-105"
+            className="object-cover"
           />
           
           {/* Clickability Overlay */}
           <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
-            <div className="bg-foreground/90 text-background p-3 rounded-full opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all duration-300 shadow-lg backdrop-blur-sm">
+            <div className="bg-charcoal/90 text-offwhite p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-lg backdrop-blur-sm">
               <Maximize2 className="w-5 h-5" />
             </div>
           </div>

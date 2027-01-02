@@ -100,7 +100,7 @@ export function Navbar() {
               <Link
                 key={section.href}
                 href={section.href}
-                className="hover:text-charcoal transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded px-1"
+                className="hover:text-charcoal transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded px-1"
               >
                 {section.label}
               </Link>
@@ -111,7 +111,7 @@ export function Navbar() {
                   e.preventDefault();
                   handleNavigation(section);
                 }}
-                className="hover:text-charcoal transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded px-1"
+                className="hover:text-charcoal transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-ink focus-visible:ring-offset-2 rounded px-1"
               >
                 {section.label}
               </button>

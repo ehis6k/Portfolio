@@ -21,8 +21,7 @@ export default function HeroSection({
   return (
     <>
       <section 
-        className={`min-h-[90vh] flex items-center justify-center relative overflow-hidden ${className || ""}`}
-        style={{ backgroundColor: '#1A1A1A' }}
+        className={`min-h-[90svh] flex items-center justify-center relative overflow-hidden ${className || ""} bg-charcoal`}
       >
         {/* Inner container with max-width and responsive grid */}
         <div className="w-full max-w-[1280px] px-4 md:px-6 lg:px-8 mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center pt-8 pb-24 lg:py-12">
@@ -31,14 +30,12 @@ export default function HeroSection({
             <StatusBadge status={content.status} />
             <div className="space-y-4">
               <h1 
-                className="font-heading font-bold text-3xl md:text-4xl lg:text-5xl leading-tight tracking-tight"
-                style={{ color: '#F8F9FA' }}
+                className="font-heading font-bold text-3xl md:text-4xl lg:text-5xl leading-tight tracking-tight text-offwhite"
               >
                 {content.headline}
               </h1>
               <p 
-                className="text-base md:text-lg leading-relaxed max-w-2xl"
-                style={{ color: '#CBD5E1' }}
+                className="text-base md:text-lg leading-relaxed max-w-2xl text-slate-300"
               >
                 {content.subheadline.replace(/\*\*/g, '')}
               </p>
@@ -75,10 +72,10 @@ export default function HeroSection({
               const nextSection = document.getElementById('projects') || document.querySelector('section:not(:first-of-type)');
               nextSection?.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }}
-            className="flex flex-col items-center gap-2 text-[#F8F9FA] hover:text-[#00D4AA] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00D4AA] focus-visible:ring-offset-2 focus-visible:ring-offset-[#1A1A1A] rounded-md p-2"
+            className="flex flex-col items-center gap-2 text-offwhite hover:text-teal transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal rounded-md p-2"
             aria-label="Scroll to next section"
           >
-            <span className="text-xs font-mono opacity-70">Scroll</span>
+            <span className="text-xs opacity-70">Scroll</span>
             <ChevronDown className="w-5 h-5 animate-subtle-bounce" />
           </button>
         </div>

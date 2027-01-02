@@ -21,7 +21,7 @@ export function ExperienceSection() {
           <div className="space-y-6 relative">
             <div className="flex items-center gap-3 mb-6">
               <Briefcase className="h-5 w-5 text-teal-ink" aria-hidden="true" />
-              <h3 className="text-sm font-semibold text-charcoal uppercase tracking-wide">
+              <h3 className="text-sm font-semibold text-charcoal">
                 Professional Experience
               </h3>
             </div>
@@ -64,7 +64,7 @@ export function ExperienceSection() {
                         {item.location && ` · ${item.location}`}
                       </p>
                       <p className="text-xs text-slate-500 mt-1">
-                        {item.start} – {item.end}
+                        {item.start} to {item.end}
                       </p>
                     </div>
                     <Badge variant="outline">Work</Badge>
@@ -87,7 +87,7 @@ export function ExperienceSection() {
           <div className="space-y-6">
             <div className="flex items-center gap-3 mb-6">
               <GraduationCap className="h-5 w-5 text-slate-600" aria-hidden="true" />
-              <h3 className="text-sm font-semibold text-charcoal uppercase tracking-wide">
+              <h3 className="text-sm font-semibold text-charcoal">
                 Education
               </h3>
             </div>
